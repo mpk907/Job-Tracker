@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-27T15:44:10Z",
+  "generated_at": "2026-11-28T14:39:43Z",
   "sources": {
     "HN Hiring": 408,
-    "Y Combinator": 166,
+    "Y Combinator": 165,
     "MedCity News": 5,
     "STAT News": 1,
     "RockHealth": 2
   },
-  "count": 580,
+  "count": 579,
   "candidates": [
     {
       "name": "1 point by d8niel 61 days ago [",
@@ -1943,19 +1943,6 @@
           "snippet": "Commure, Inc. | San Francisco, CA | Multiple positions | Fulltime | ONSITE We are a stealth startup working to fix the software doctors use. If you have seen wh"
         }
       ]
-    },
-    {
-      "name": "CONUS",
-      "website": "https://www.conus-med.com",
-      "one_liner": "Medical Device Platform for Hospitals",
-      "stage": "Early",
-      "batch": "Fall 2026",
-      "team_size": 3,
-      "location": "Cologne, NRW, Germany",
-      "sources": [
-        "Y Combinator"
-      ],
-      "evidence": []
     },
     {
       "name": "Cotiviti Labs",
@@ -6501,11 +6488,6 @@
           "source": "STAT News",
           "url": "https://www.statnews.com/2026/11/24/medical-school-class-attendance-why-i-keep-going/?utm_campaign=rss",
           "snippet": "Opinion: Why medical students should keep going to class"
-        },
-        {
-          "source": "STAT News",
-          "url": "https://www.statnews.com/2026/11/24/genomic-testing-sequenced-once-tested-often/?utm_campaign=rss",
-          "snippet": "Opinion: Genomic testing is too fragmented. Instead, we should test once and evaluate often"
         }
       ]
     },
