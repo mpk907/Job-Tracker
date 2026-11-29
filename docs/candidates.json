@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-28T14:39:43Z",
+  "generated_at": "2026-11-29T14:41:10Z",
   "sources": {
     "HN Hiring": 408,
     "Y Combinator": 165,
-    "MedCity News": 5,
+    "MedCity News": 3,
     "STAT News": 1,
     "RockHealth": 2
   },
-  "count": 579,
+  "count": 577,
   "candidates": [
     {
       "name": "1 point by d8niel 61 days ago [",
@@ -5290,25 +5290,6 @@
       ]
     },
     {
-      "name": "Marrow Therapeutics",
-      "website": "",
-      "one_liner": "Marrow Therapeutics Unveils $173M for ‘Trojan Horse’ Delivery of Blood Disorder Drugs",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "MedCity News"
-      ],
-      "evidence": [
-        {
-          "source": "MedCity News",
-          "url": "https://medcitynews.com/2026/11/marrow-therapeutics-startup-transferrin-receptor-sickle-cell-beta-thalassemia-bcl11a/",
-          "snippet": "Marrow Therapeutics Unveils $173M for ‘Trojan Horse’ Delivery of Blood Disorder Drugs"
-        }
-      ]
-    },
-    {
       "name": "Mason",
       "website": "",
       "one_liner": "Mason | Senior Software Engineer (Backend, Frontend) | SEATTLE |  http://www.bymason.com  WHO ARE WE? We're Mason, a YC (W16) company building mobile deployment infrastructure for companies to build solutions atop their own Android-based de",
@@ -10075,25 +10056,6 @@
         "Y Combinator"
       ],
       "evidence": []
-    },
-    {
-      "name": "Viz.ai",
-      "website": "",
-      "one_liner": "Viz.ai Partners with Wolters Kluwer Health to Add UpToDate Resource to its Platform",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "MedCity News"
-      ],
-      "evidence": [
-        {
-          "source": "MedCity News",
-          "url": "https://medcitynews.com/2026/11/viz-ai-partners-with-wolters-kluwer-health-to-add-uptodate-resource-to-its-platform/",
-          "snippet": "Viz.ai Partners with Wolters Kluwer Health to Add UpToDate Resource to its Platform"
-        }
-      ]
     },
     {
       "name": "Waterline Data (https://www.waterlinedata.com/)",
