@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-29T16:04:07Z",
+  "generated_at": "2026-11-30T17:34:06Z",
   "sources": {
     "HN Hiring": 408,
-    "Y Combinator": 165,
+    "Y Combinator": 166,
     "MedCity News": 3,
     "STAT News": 1,
     "RockHealth": 2
   },
-  "count": 577,
+  "count": 578,
   "candidates": [
     {
       "name": "1 point by d8niel 61 days ago [",
@@ -3942,25 +3942,6 @@
       ]
     },
     {
-      "name": "Hone Health",
-      "website": "",
-      "one_liner": "Hone Health Secures $228M for Longevity Platform",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "MedCity News"
-      ],
-      "evidence": [
-        {
-          "source": "MedCity News",
-          "url": "https://medcitynews.com/2026/11/hone-health-secures-228m-for-longevity-platform/",
-          "snippet": "Hone Health Secures $228M for Longevity Platform"
-        }
-      ]
-    },
-    {
       "name": "http://500px.com, Toronto Downtown, Fulltime",
       "website": "",
       "one_liner": "http://500px.com , Toronto Downtown, Fulltime We value small teams, engineering-friendly culture, beautiful design and getting things done. Our technology stack includes: RoR, Go, Backbone/Marionette, Elastic Search, Chef, AWS, Hadoop, Pyt",
@@ -4182,6 +4163,25 @@
         "Y Combinator"
       ],
       "evidence": []
+    },
+    {
+      "name": "Imagine360 CEO",
+      "website": "",
+      "one_liner": "Imagine360 CEO: Alternative Health Plans Can  Bend the Cost Curve by Addressing Unit Costs",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "MedCity News"
+      ],
+      "evidence": [
+        {
+          "source": "MedCity News",
+          "url": "https://medcitynews.com/2026/11/imagine360-ceo-alternative-health-plans-can-bend-the-cost-curve-by-addressing-unit-costs/",
+          "snippet": "Imagine360 CEO: Alternative Health Plans Can  Bend the Cost Curve by Addressing Unit Costs"
+        }
+      ]
     },
     {
       "name": "iMarc",
@@ -6456,7 +6456,7 @@
     {
       "name": "Opinion",
       "website": "",
-      "one_liner": "Opinion: Why medical students should keep going to class",
+      "one_liner": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community",
       "stage": null,
       "batch": null,
       "team_size": null,
@@ -6467,8 +6467,13 @@
       "evidence": [
         {
           "source": "STAT News",
-          "url": "https://www.statnews.com/2026/11/24/medical-school-class-attendance-why-i-keep-going/?utm_campaign=rss",
-          "snippet": "Opinion: Why medical students should keep going to class"
+          "url": "https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/?utm_campaign=rss",
+          "snippet": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community"
+        },
+        {
+          "source": "STAT News",
+          "url": "https://www.statnews.com/2026/11/30/california-ai-doctor-ban-research-doctronic-utah/?utm_campaign=rss",
+          "snippet": "Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead"
         }
       ]
     },
@@ -7149,6 +7154,19 @@
           "snippet": "Postie | Machine Learning Engineer, Data Scientist, Data Engineer | Southern California or REMOTE (USA) |  https://postie.com  | Full Time Postie works with top"
         }
       ]
+    },
+    {
+      "name": "Preload",
+      "website": "https://preload.ai",
+      "one_liner": "The physical intelligence layer for surgery",
+      "stage": "Early",
+      "batch": "Fall 2026",
+      "team_size": 3,
+      "location": "San Francisco, CA, USA",
+      "sources": [
+        "Y Combinator"
+      ],
+      "evidence": []
     },
     {
       "name": "Prescience, Inc.",
