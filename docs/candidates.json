@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-30T17:34:06Z",
+  "generated_at": "2026-12-02T00:34:53Z",
   "sources": {
     "HN Hiring": 408,
     "Y Combinator": 166,
-    "MedCity News": 3,
+    "MedCity News": 2,
     "STAT News": 1,
     "RockHealth": 2
   },
-  "count": 578,
+  "count": 577,
   "candidates": [
     {
       "name": "1 point by d8niel 61 days ago [",
@@ -4216,25 +4216,6 @@
       "evidence": []
     },
     {
-      "name": "Independent Benefits Platform Leader",
-      "website": "",
-      "one_liner": "Independent Benefits Platform Leader: Market Forces Prevent Employers From Getting Best Solution",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "MedCity News"
-      ],
-      "evidence": [
-        {
-          "source": "MedCity News",
-          "url": "https://medcitynews.com/2026/11/independent-benefits-platform-leader-market-forces-prevent-employers-from-getting-best-solution/",
-          "snippet": "Independent Benefits Platform Leader: Market Forces Prevent Employers From Getting Best Solution"
-        }
-      ]
-    },
-    {
       "name": "Infectious Media",
       "website": "",
       "one_liner": "Infectious Media | London, England | Onsite, EU Only | Many! We are a young, vibrant and award winning company specialising in programmatic advertising. Founded in 2008 at the inception of programmatic, we were one of the first practitioner",
@@ -5461,6 +5442,25 @@
       "evidence": []
     },
     {
+      "name": "MedCity FemFwd",
+      "website": "",
+      "one_liner": "MedCity FemFwd: What the Midterm Results Mean for Women’s Health",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "MedCity News"
+      ],
+      "evidence": [
+        {
+          "source": "MedCity News",
+          "url": "https://medcitynews.com/2026/12/medcity-femfwd-what-the-midterm-results-mean-for-womens-health/",
+          "snippet": "MedCity FemFwd: What the Midterm Results Mean for Women’s Health"
+        }
+      ]
+    },
+    {
       "name": "Mederva",
       "website": "https://medervahealth.com/",
       "one_liner": "Longevity for the 99%.",
@@ -6456,7 +6456,7 @@
     {
       "name": "Opinion",
       "website": "",
-      "one_liner": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community",
+      "one_liner": "Opinion: Our new research shows there is a path out of distrust in public health",
       "stage": null,
       "batch": null,
       "team_size": null,
@@ -6467,13 +6467,13 @@
       "evidence": [
         {
           "source": "STAT News",
-          "url": "https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/?utm_campaign=rss",
-          "snippet": "Opinion: In blocking deramiocel, the FDA betrayed the rare disease community"
+          "url": "https://www.statnews.com/2026/12/01/americans-trust-public-health-research-survey-republicans-transprency/?utm_campaign=rss",
+          "snippet": "Opinion: Our new research shows there is a path out of distrust in public health"
         },
         {
           "source": "STAT News",
-          "url": "https://www.statnews.com/2026/11/30/california-ai-doctor-ban-research-doctronic-utah/?utm_campaign=rss",
-          "snippet": "Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead"
+          "url": "https://www.statnews.com/2026/12/01/community-engaged-medical-education-training/?utm_campaign=rss",
+          "snippet": "Opinion: Doctors in training have to get out of the classroom and into the living room"
         }
       ]
     },
@@ -10148,25 +10148,6 @@
           "source": "HN Hiring",
           "url": "https://news.ycombinator.com/item?id=12846216#12851079",
           "snippet": "Wellframe | Boston | Onsite\nWellframe is building a way for people and healthcare practitioners to connect instantly.  We simplify patient communication with th"
-        }
-      ]
-    },
-    {
-      "name": "Who Should Make Medical-Necessity Decisions",
-      "website": "",
-      "one_liner": "Who Should Make Medical-Necessity Decisions: AI, Insurers or Treating Physicians?",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "MedCity News"
-      ],
-      "evidence": [
-        {
-          "source": "MedCity News",
-          "url": "https://medcitynews.com/2026/11/who-should-make-medical-necessity-decisions-ai-insurers-or-treating-physicians/",
-          "snippet": "Who Should Make Medical-Necessity Decisions: AI, Insurers or Treating Physicians?"
         }
       ]
     },
