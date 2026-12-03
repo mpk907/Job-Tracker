@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-02T00:34:53Z",
+  "generated_at": "2026-12-03T05:45:39Z",
   "sources": {
     "HN Hiring": 408,
-    "Y Combinator": 166,
-    "MedCity News": 2,
+    "Y Combinator": 169,
+    "MedCity News": 3,
     "STAT News": 1,
     "RockHealth": 2
   },
-  "count": 577,
+  "count": 581,
   "candidates": [
     {
       "name": "1 point by d8niel 61 days ago [",
@@ -3068,6 +3068,19 @@
       ]
     },
     {
+      "name": "Fort",
+      "website": "https://fort.cx",
+      "one_liner": "Strength Tracking Wearable",
+      "stage": "Early",
+      "batch": "Winter 2026",
+      "team_size": 4,
+      "location": "San Francisco, CA, USA",
+      "sources": [
+        "Y Combinator"
+      ],
+      "evidence": []
+    },
+    {
       "name": "Fortuna Health",
       "website": "https://fortunahealth.com/",
       "one_liner": "TurboTax for Medicaid",
@@ -5506,6 +5519,19 @@
       "evidence": []
     },
     {
+      "name": "Mednet",
+      "website": "https://www.themednet.org",
+      "one_liner": "Mednet helps doctors answer their toughest clinical questions —…",
+      "stage": "Growth",
+      "batch": "Winter 2017",
+      "team_size": 35,
+      "location": "New York City, NY, USA",
+      "sources": [
+        "Y Combinator"
+      ],
+      "evidence": []
+    },
+    {
       "name": "Medplum",
       "website": "https://www.medplum.com",
       "one_liner": "API first electronic health record (EHR) that is open source",
@@ -6456,7 +6482,7 @@
     {
       "name": "Opinion",
       "website": "",
-      "one_liner": "Opinion: Our new research shows there is a path out of distrust in public health",
+      "one_liner": "Opinion: Medical AI benchmarks are a mess. Here’s what should change",
       "stage": null,
       "batch": null,
       "team_size": null,
@@ -6467,13 +6493,13 @@
       "evidence": [
         {
           "source": "STAT News",
-          "url": "https://www.statnews.com/2026/12/01/americans-trust-public-health-research-survey-republicans-transprency/?utm_campaign=rss",
-          "snippet": "Opinion: Our new research shows there is a path out of distrust in public health"
+          "url": "https://www.statnews.com/2026/12/02/medical-ai-benchmarks-taxonomy-stanford-medhelm-consortium/?utm_campaign=rss",
+          "snippet": "Opinion: Medical AI benchmarks are a mess. Here’s what should change"
         },
         {
           "source": "STAT News",
-          "url": "https://www.statnews.com/2026/12/01/community-engaged-medical-education-training/?utm_campaign=rss",
-          "snippet": "Opinion: Doctors in training have to get out of the classroom and into the living room"
+          "url": "https://www.statnews.com/2026/12/01/americans-trust-public-health-research-survey-republicans-transprency/?utm_campaign=rss",
+          "snippet": "Opinion: Our new research shows there is a path out of distrust in public health"
         }
       ]
     },
@@ -7650,7 +7676,7 @@
       "one_liner": "Robots that care for humans",
       "stage": "Early",
       "batch": "Fall 2026",
-      "team_size": 2,
+      "team_size": 5,
       "location": "San Francisco, CA, USA",
       "sources": [
         "Y Combinator"
@@ -8793,6 +8819,25 @@
       ]
     },
     {
+      "name": "Startup",
+      "website": "",
+      "one_liner": "Startup Raises $3.3M to Expand Access to Health Benefits for Hospitality Workers",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "MedCity News"
+      ],
+      "evidence": [
+        {
+          "source": "MedCity News",
+          "url": "https://medcitynews.com/2026/12/startup-raises-3-3m-to-expand-access-to-health-benefits-for-hospitality-workers/",
+          "snippet": "Startup Raises $3.3M to Expand Access to Health Benefits for Hospitality Workers"
+        }
+      ]
+    },
+    {
       "name": "Stasis Labs",
       "website": "",
       "one_liner": "Stasis Labs |  https://www.stasislabs.com  | Onsite Bangalore, India or Los Angeles, USA Up to 75% of injuries and deaths in hospitals happen to patients who lack continuous monitoring technology. Existing solutions are expensive and comple",
@@ -8920,6 +8965,19 @@
           "snippet": "Stryd, Boulder, CO, Techstars Boulder 2015 | Full-time or Intern | iOS Developer  http://www.stryd.com  Stryd is a multidisciplinary team that is enthusiastic a"
         }
       ]
+    },
+    {
+      "name": "Substrate",
+      "website": "https://www.substrate.cc/",
+      "one_liner": "Artificial Intelligence for your medical billing team",
+      "stage": "Early",
+      "batch": "Summer 2024",
+      "team_size": 2,
+      "location": "San Francisco, CA, USA; Remote",
+      "sources": [
+        "Y Combinator"
+      ],
+      "evidence": []
     },
     {
       "name": "Suggestion: It would be neat if the job listing didn't just specify the things t",
@@ -10286,7 +10344,7 @@
     },
     {
       "name": "YouShift",
-      "website": "https://www.you-shift.com/",
+      "website": "https://www.youshift.com/",
       "one_liner": "The OS for hospital workforce management",
       "stage": "Early",
       "batch": "Winter 2025",
