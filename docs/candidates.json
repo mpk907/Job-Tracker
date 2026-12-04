@@ -1,13 +1,14 @@
 {
-  "generated_at": "2026-12-03T05:45:39Z",
+  "generated_at": "2026-12-04T06:29:13Z",
   "sources": {
     "HN Hiring": 408,
     "Y Combinator": 169,
-    "MedCity News": 3,
+    "Endpoints News": 2,
+    "MedCity News": 4,
     "STAT News": 1,
     "RockHealth": 2
   },
-  "count": 581,
+  "count": 584,
   "candidates": [
     {
       "name": "1 point by d8niel 61 days ago [",
@@ -951,6 +952,25 @@
           "source": "HN Hiring",
           "url": "https://news.ycombinator.com/item?id=15384262#15391479",
           "snippet": "BigchainDB | Python - Decentralized Software Engineer| Berlin, Germany | Full-time ONSITE |  http://www.bigchaindb.com  BigchainDB is a leader in the blockchain"
+        }
+      ]
+    },
+    {
+      "name": "Blackbird Health",
+      "website": "",
+      "one_liner": "Blackbird Health raises $32M Series B for pediatric mental health",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "Endpoints News"
+      ],
+      "evidence": [
+        {
+          "source": "Endpoints News",
+          "url": "https://endpoints.news/exclusive-blackbird-health-raises-32m-series-b-for-pediatric-mental-health/",
+          "snippet": "Blackbird Health raises $32M Series B for pediatric mental health"
         }
       ]
     },
@@ -3030,6 +3050,25 @@
       ]
     },
     {
+      "name": "Flo Health",
+      "website": "",
+      "one_liner": "Flo Health Acquires Elektra Health, Partners with Hello Alpha",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "MedCity News"
+      ],
+      "evidence": [
+        {
+          "source": "MedCity News",
+          "url": "https://medcitynews.com/2026/12/flo-health-acquires-elektra-health-partners-with-hello-alpha/",
+          "snippet": "Flo Health Acquires Elektra Health, Partners with Hello Alpha"
+        }
+      ]
+    },
+    {
       "name": "Flow Commerce",
       "website": "",
       "one_liner": "Flow Commerce | Hoboken NJ | Full-time, onsite Flow is making it simple for ecommerce companies to create great customer experiences globally. We do this by building software that provides country specific and local information across the e",
@@ -3518,6 +3557,25 @@
           "source": "HN Hiring",
           "url": "https://news.ycombinator.com/item?id=12846216#12851578",
           "snippet": "GrandRounds |  https://www.grandrounds.com/|  San Francisco | ONSITE - Data Driven Healthcare We use data to identify patients, clinical situations and connect "
+        }
+      ]
+    },
+    {
+      "name": "GSK",
+      "website": "",
+      "one_liner": "GSK launches Shingrix study on CV events; Ono plans Ph3 despite Alzheimer's miss",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "Endpoints News"
+      ],
+      "evidence": [
+        {
+          "source": "Endpoints News",
+          "url": "https://endpoints.news/gsk-launches-shingrix-study-on-cv-events-ono-plans-ph3-despite-alzheimers-miss/",
+          "snippet": "GSK launches Shingrix study on CV events; Ono plans Ph3 despite Alzheimer's miss"
         }
       ]
     },
@@ -6482,7 +6540,7 @@
     {
       "name": "Opinion",
       "website": "",
-      "one_liner": "Opinion: Medical AI benchmarks are a mess. Here’s what should change",
+      "one_liner": "Opinion: Medical schools must build climate change into the curriculum",
       "stage": null,
       "batch": null,
       "team_size": null,
@@ -6493,13 +6551,8 @@
       "evidence": [
         {
           "source": "STAT News",
-          "url": "https://www.statnews.com/2026/12/02/medical-ai-benchmarks-taxonomy-stanford-medhelm-consortium/?utm_campaign=rss",
-          "snippet": "Opinion: Medical AI benchmarks are a mess. Here’s what should change"
-        },
-        {
-          "source": "STAT News",
-          "url": "https://www.statnews.com/2026/12/01/americans-trust-public-health-research-survey-republicans-transprency/?utm_campaign=rss",
-          "snippet": "Opinion: Our new research shows there is a path out of distrust in public health"
+          "url": "https://www.statnews.com/2026/12/03/medical-school-climate-change-planetary-health-curriculum/?utm_campaign=rss",
+          "snippet": "Opinion: Medical schools must build climate change into the curriculum"
         }
       ]
     },
