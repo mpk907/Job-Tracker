@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-04T06:29:13Z",
+  "generated_at": "2026-12-05T14:49:40Z",
   "sources": {
     "HN Hiring": 408,
-    "Y Combinator": 169,
+    "Y Combinator": 170,
     "Endpoints News": 2,
-    "MedCity News": 4,
-    "STAT News": 1,
-    "RockHealth": 2
+    "MedCity News": 5,
+    "RockHealth": 2,
+    "BioPharma Dive": 1
   },
-  "count": 584,
+  "count": 585,
   "candidates": [
     {
       "name": "1 point by d8niel 61 days ago [",
@@ -964,13 +964,19 @@
       "team_size": null,
       "location": null,
       "sources": [
-        "Endpoints News"
+        "Endpoints News",
+        "MedCity News"
       ],
       "evidence": [
         {
           "source": "Endpoints News",
           "url": "https://endpoints.news/exclusive-blackbird-health-raises-32m-series-b-for-pediatric-mental-health/",
           "snippet": "Blackbird Health raises $32M Series B for pediatric mental health"
+        },
+        {
+          "source": "MedCity News",
+          "url": "https://medcitynews.com/2026/12/blackbird-health-raises-32m-to-advance-pediatric-mental-health-support/",
+          "snippet": "Blackbird Health Raises $32M to Advance Pediatric Mental Health Support"
         }
       ]
     },
@@ -1030,6 +1036,19 @@
           "snippet": "Blue Ridge Labs @ Robin Hood | Full Stack Engineer | New York City | Onsite |  https://labs.robinhood.org/fellowship/  Our Fellowship helps top developers, desi"
         }
       ]
+    },
+    {
+      "name": "BLUUMBIO",
+      "website": "http://www.bluumbio.com",
+      "one_liner": "We make bacteria and plants that clean up pollution.",
+      "stage": "Early",
+      "batch": "Summer 2021",
+      "team_size": 5,
+      "location": "San Francisco, CA, USA",
+      "sources": [
+        "Y Combinator"
+      ],
+      "evidence": []
     },
     {
       "name": "Body Labs (www.bodylabs.com)",
@@ -3691,7 +3710,7 @@
       "one_liner": "AI-native CRO for clinical trial operations",
       "stage": "Early",
       "batch": "Spring 2026",
-      "team_size": 4,
+      "team_size": 5,
       "location": "San Francisco, CA, USA",
       "sources": [
         "Y Combinator"
@@ -6538,25 +6557,6 @@
       "evidence": []
     },
     {
-      "name": "Opinion",
-      "website": "",
-      "one_liner": "Opinion: Medical schools must build climate change into the curriculum",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "STAT News"
-      ],
-      "evidence": [
-        {
-          "source": "STAT News",
-          "url": "https://www.statnews.com/2026/12/03/medical-school-climate-change-planetary-health-curriculum/?utm_campaign=rss",
-          "snippet": "Opinion: Medical schools must build climate change into the curriculum"
-        }
-      ]
-    },
-    {
       "name": "OpsTalent",
       "website": "",
       "one_liner": "OpsTalent | Angular Front End Developer| Full-time | Wroclaw, Poland OpsTalent is a software development & multi-lingual company created by young, ambitious and open for new challenges people as well as by experienced professionals, who are",
@@ -7205,7 +7205,7 @@
     {
       "name": "PostEra",
       "website": "https://postera.ai/",
-      "one_liner": "Medicinal Chemistry powered by Machine Learning",
+      "one_liner": "PostEra is building an AI-first biotech. We use Proton, our AI…",
       "stage": "Growth",
       "batch": "Winter 2020",
       "team_size": 40,
@@ -9386,6 +9386,25 @@
           "source": "HN Hiring",
           "url": "https://news.ycombinator.com/item?id=22665398#22665649",
           "snippet": "The Pacific Financial Group | DevOps Engineer | REMOTE (US based) | Full Time | tpfg.com The Pacific Financial Group Inc. (‘TPFG’) is an innovative, fast growin"
+        }
+      ]
+    },
+    {
+      "name": "The week in charts",
+      "website": "",
+      "one_liner": "The week in charts: the FDA’s revolving door",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "BioPharma Dive"
+      ],
+      "evidence": [
+        {
+          "source": "BioPharma Dive",
+          "url": "https://www.biopharmadive.com/news/biotech-charts-fda-leadership-changes-pd1-vegf-stocks/876410/",
+          "snippet": "The week in charts: the FDA’s revolving door"
         }
       ]
     },
