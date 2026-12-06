@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-06T14:49:25Z",
+  "generated_at": "2026-12-06T16:11:12Z",
   "sources": {
     "HN Hiring": 408,
     "Y Combinator": 170,
     "Endpoints News": 2,
-    "MedCity News": 5,
+    "MedCity News": 4,
     "RockHealth": 2,
     "BioPharma Dive": 1
   },
-  "count": 585,
+  "count": 584,
   "candidates": [
     {
       "name": "1 point by d8niel 61 days ago [",
@@ -4253,25 +4253,6 @@
         "Y Combinator"
       ],
       "evidence": []
-    },
-    {
-      "name": "Imagine360 CEO",
-      "website": "",
-      "one_liner": "Imagine360 CEO: Alternative Health Plans Can  Bend the Cost Curve by Addressing Unit Costs",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "MedCity News"
-      ],
-      "evidence": [
-        {
-          "source": "MedCity News",
-          "url": "https://medcitynews.com/2026/11/imagine360-ceo-alternative-health-plans-can-bend-the-cost-curve-by-addressing-unit-costs/",
-          "snippet": "Imagine360 CEO: Alternative Health Plans Can  Bend the Cost Curve by Addressing Unit Costs"
-        }
-      ]
     },
     {
       "name": "iMarc",
