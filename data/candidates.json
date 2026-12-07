@@ -1,10 +1,11 @@
 {
-  "generated_at": "2026-12-06T16:11:12Z",
+  "generated_at": "2026-12-07T17:42:59Z",
   "sources": {
     "HN Hiring": 408,
-    "Y Combinator": 170,
+    "Y Combinator": 169,
     "Endpoints News": 2,
     "MedCity News": 4,
+    "STAT News": 1,
     "RockHealth": 2,
     "BioPharma Dive": 1
   },
@@ -3705,19 +3706,6 @@
       ]
     },
     {
-      "name": "Harbor",
-      "website": "https://runharbor.com/",
-      "one_liner": "AI-native CRO for clinical trial operations",
-      "stage": "Early",
-      "batch": "Spring 2026",
-      "team_size": 5,
-      "location": "San Francisco, CA, USA",
-      "sources": [
-        "Y Combinator"
-      ],
-      "evidence": []
-    },
-    {
       "name": "Hart",
       "website": "",
       "one_liner": "Hart | SDET | Anaheim, CA | ONSITE We are looking for a strong SDET to round out our team.  The ideal candidate would have a mix of experience in both manual and automated testing, with a strong understanding of when to use each.  This team",
@@ -6536,6 +6524,25 @@
         "Y Combinator"
       ],
       "evidence": []
+    },
+    {
+      "name": "Opinion",
+      "website": "",
+      "one_liner": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "STAT News"
+      ],
+      "evidence": [
+        {
+          "source": "STAT News",
+          "url": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/?utm_campaign=rss",
+          "snippet": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors"
+        }
+      ]
     },
     {
       "name": "OpsTalent",
