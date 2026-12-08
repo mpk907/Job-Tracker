@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-07T17:42:59Z",
+  "generated_at": "2026-12-08T17:20:52Z",
   "sources": {
     "HN Hiring": 408,
     "Y Combinator": 169,
-    "Endpoints News": 2,
-    "MedCity News": 4,
+    "MedCity News": 3,
     "STAT News": 1,
     "RockHealth": 2,
-    "BioPharma Dive": 1
+    "BioPharma Dive": 1,
+    "Endpoints News": 1
   },
-  "count": 584,
+  "count": 583,
   "candidates": [
     {
       "name": "1 point by d8niel 61 days ago [",
@@ -959,21 +959,15 @@
     {
       "name": "Blackbird Health",
       "website": "",
-      "one_liner": "Blackbird Health raises $32M Series B for pediatric mental health",
+      "one_liner": "Blackbird Health Raises $32M to Advance Pediatric Mental Health Support",
       "stage": null,
       "batch": null,
       "team_size": null,
       "location": null,
       "sources": [
-        "Endpoints News",
         "MedCity News"
       ],
       "evidence": [
-        {
-          "source": "Endpoints News",
-          "url": "https://endpoints.news/exclusive-blackbird-health-raises-32m-series-b-for-pediatric-mental-health/",
-          "snippet": "Blackbird Health raises $32M Series B for pediatric mental health"
-        },
         {
           "source": "MedCity News",
           "url": "https://medcitynews.com/2026/12/blackbird-health-raises-32m-to-advance-pediatric-mental-health-support/",
@@ -3581,25 +3575,6 @@
       ]
     },
     {
-      "name": "GSK",
-      "website": "",
-      "one_liner": "GSK launches Shingrix study on CV events; Ono plans Ph3 despite Alzheimer's miss",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "Endpoints News"
-      ],
-      "evidence": [
-        {
-          "source": "Endpoints News",
-          "url": "https://endpoints.news/gsk-launches-shingrix-study-on-cv-events-ono-plans-ph3-despite-alzheimers-miss/",
-          "snippet": "GSK launches Shingrix study on CV events; Ono plans Ph3 despite Alzheimer's miss"
-        }
-      ]
-    },
-    {
       "name": "Guardant Health",
       "website": "",
       "one_liner": "Guardant Health | Redwood City, CA | ONSITE |  http://guardanthealth.com  Guardant Health develops diagnostic technologies to improve cancer management. We are the market leaders in liquid-biopsies. We take blood samples and are able to det",
@@ -4827,7 +4802,7 @@
       "one_liner": "Making doctors 2x more efficient with AI note-taking & charge capture",
       "stage": "Early",
       "batch": "Summer 2022",
-      "team_size": null,
+      "team_size": 35,
       "location": "San Francisco, CA, USA",
       "sources": [
         "Y Combinator"
@@ -5499,25 +5474,6 @@
         "Y Combinator"
       ],
       "evidence": []
-    },
-    {
-      "name": "MedCity FemFwd",
-      "website": "",
-      "one_liner": "MedCity FemFwd: What the Midterm Results Mean for Women’s Health",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "MedCity News"
-      ],
-      "evidence": [
-        {
-          "source": "MedCity News",
-          "url": "https://medcitynews.com/2026/12/medcity-femfwd-what-the-midterm-results-mean-for-womens-health/",
-          "snippet": "MedCity FemFwd: What the Midterm Results Mean for Women’s Health"
-        }
-      ]
     },
     {
       "name": "Mederva",
@@ -6528,7 +6484,7 @@
     {
       "name": "Opinion",
       "website": "",
-      "one_liner": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors",
+      "one_liner": "Opinion: Ten years ago, my cancer treatment made headlines. It almost didn’t happen",
       "stage": null,
       "batch": null,
       "team_size": null,
@@ -6537,6 +6493,11 @@
         "STAT News"
       ],
       "evidence": [
+        {
+          "source": "STAT News",
+          "url": "https://www.statnews.com/2026/12/08/cancer-personalized-immunotherapy-treatment-patient-4095-clinical-trials/?utm_campaign=rss",
+          "snippet": "Opinion: Ten years ago, my cancer treatment made headlines. It almost didn’t happen"
+        },
         {
           "source": "STAT News",
           "url": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/?utm_campaign=rss",
@@ -9830,10 +9791,10 @@
     {
       "name": "Untether Labs",
       "website": "https://untetherlabs.com",
-      "one_liner": "Scheduling software for digital health clinics to do more with less.",
+      "one_liner": "AI workforce management for telehealth and health systems.",
       "stage": "Early",
       "batch": "Winter 2023",
-      "team_size": 6,
+      "team_size": 8,
       "location": "San Francisco, CA, USA",
       "sources": [
         "Y Combinator"
@@ -10192,6 +10153,25 @@
         "Y Combinator"
       ],
       "evidence": []
+    },
+    {
+      "name": "Vivace",
+      "website": "",
+      "one_liner": "Vivace raises $140M to fund late-stage trials of mesothelioma drug",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "Endpoints News"
+      ],
+      "evidence": [
+        {
+          "source": "Endpoints News",
+          "url": "https://endpoints.news/vivace-raises-140m-to-fund-late-stage-trials-of-mesothelioma-drug/",
+          "snippet": "Vivace raises $140M to fund late-stage trials of mesothelioma drug"
+        }
+      ]
     },
     {
       "name": "Waterline Data (https://www.waterlinedata.com/)",
