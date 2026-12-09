@@ -1,13 +1,12 @@
 {
-  "generated_at": "2026-12-08T17:20:52Z",
+  "generated_at": "2026-12-09T19:33:39Z",
   "sources": {
     "HN Hiring": 408,
     "Y Combinator": 169,
+    "Endpoints News": 2,
     "MedCity News": 3,
-    "STAT News": 1,
-    "RockHealth": 2,
     "BioPharma Dive": 1,
-    "Endpoints News": 1
+    "RockHealth": 2
   },
   "count": 583,
   "candidates": [
@@ -953,6 +952,25 @@
           "source": "HN Hiring",
           "url": "https://news.ycombinator.com/item?id=15384262#15391479",
           "snippet": "BigchainDB | Python - Decentralized Software Engineer| Berlin, Germany | Full-time ONSITE |  http://www.bigchaindb.com  BigchainDB is a leader in the blockchain"
+        }
+      ]
+    },
+    {
+      "name": "biotech Enara",
+      "website": "",
+      "one_liner": "biotech Enara lands $117M for T cell engagers",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "Endpoints News"
+      ],
+      "evidence": [
+        {
+          "source": "Endpoints News",
+          "url": "https://endpoints.news/uk-biotech-enara-lands-117m-for-t-cell-engagers/",
+          "snippet": "biotech Enara lands $117M for T cell engagers"
         }
       ]
     },
@@ -2248,7 +2266,7 @@
     {
       "name": "Denta",
       "website": "https://denta.com",
-      "one_liner": "Fortune 500 Dental Benefits",
+      "one_liner": "Health Insurance for Startups",
       "stage": "Early",
       "batch": "Summer 2026",
       "team_size": 3,
@@ -3318,6 +3336,25 @@
       ]
     },
     {
+      "name": "gene therapy biotech",
+      "website": "",
+      "one_liner": "A gene therapy biotech debuts with a MASH-targeting treatment",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "BioPharma Dive"
+      ],
+      "evidence": [
+        {
+          "source": "BioPharma Dive",
+          "url": "https://www.biopharmadive.com/news/source-bio-gene-therapy-mash-fgf21/876771/",
+          "snippet": "A gene therapy biotech debuts with a MASH-targeting treatment"
+        }
+      ]
+    },
+    {
       "name": "General Proximity",
       "website": "https://www.generalproximity.bio/",
       "one_liner": "The next generation of induced-proximity medicines.",
@@ -3485,19 +3522,6 @@
           "snippet": "Glassdoor | Mill Valley, CA (near San Francisco) | Senior Software Engineer (and other roles) | Full-time | Onsite |  https://www.glassdoor.com/glassdoor  We’re"
         }
       ]
-    },
-    {
-      "name": "GloGlo",
-      "website": "https://gloglo.com",
-      "one_liner": "Solving autoimmune diseases with AI, starting with type 1 diabetes.",
-      "stage": "Early",
-      "batch": "Winter 2024",
-      "team_size": 3,
-      "location": "San Francisco, CA, USA",
-      "sources": [
-        "Y Combinator"
-      ],
-      "evidence": []
     },
     {
       "name": "GoGoGrandparent",
@@ -6482,30 +6506,6 @@
       "evidence": []
     },
     {
-      "name": "Opinion",
-      "website": "",
-      "one_liner": "Opinion: Ten years ago, my cancer treatment made headlines. It almost didn’t happen",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "STAT News"
-      ],
-      "evidence": [
-        {
-          "source": "STAT News",
-          "url": "https://www.statnews.com/2026/12/08/cancer-personalized-immunotherapy-treatment-patient-4095-clinical-trials/?utm_campaign=rss",
-          "snippet": "Opinion: Ten years ago, my cancer treatment made headlines. It almost didn’t happen"
-        },
-        {
-          "source": "STAT News",
-          "url": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/?utm_campaign=rss",
-          "snippet": "Opinion: I’m a former Harvard Medical School dean, and I’m cautiously optimistic about AI for training future doctors"
-        }
-      ]
-    },
-    {
       "name": "OpsTalent",
       "website": "",
       "one_liner": "OpsTalent | Angular Front End Developer| Full-time | Wroclaw, Poland OpsTalent is a software development & multi-lingual company created by young, ambitious and open for new challenges people as well as by experienced professionals, who are",
@@ -6776,6 +6776,19 @@
       "batch": "Summer 2019",
       "team_size": 500,
       "location": "San Francisco, CA, USA; Remote",
+      "sources": [
+        "Y Combinator"
+      ],
+      "evidence": []
+    },
+    {
+      "name": "Parabolic Bio",
+      "website": "https://parabolic.bio",
+      "one_liner": "Solving autoimmune diseases with AI, starting with type 1 diabetes.",
+      "stage": "Early",
+      "batch": "Winter 2024",
+      "team_size": 3,
+      "location": "San Francisco, CA, USA",
       "sources": [
         "Y Combinator"
       ],
@@ -9335,25 +9348,6 @@
           "source": "HN Hiring",
           "url": "https://news.ycombinator.com/item?id=22665398#22665649",
           "snippet": "The Pacific Financial Group | DevOps Engineer | REMOTE (US based) | Full Time | tpfg.com The Pacific Financial Group Inc. (‘TPFG’) is an innovative, fast growin"
-        }
-      ]
-    },
-    {
-      "name": "The week in charts",
-      "website": "",
-      "one_liner": "The week in charts: the FDA’s revolving door",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "BioPharma Dive"
-      ],
-      "evidence": [
-        {
-          "source": "BioPharma Dive",
-          "url": "https://www.biopharmadive.com/news/biotech-charts-fda-leadership-changes-pd1-vegf-stocks/876410/",
-          "snippet": "The week in charts: the FDA’s revolving door"
         }
       ]
     },
