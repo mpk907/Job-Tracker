@@ -1,14 +1,15 @@
 {
-  "generated_at": "2026-12-09T19:33:39Z",
+  "generated_at": "2026-12-10T21:31:45Z",
   "sources": {
     "HN Hiring": 408,
-    "Y Combinator": 169,
-    "Endpoints News": 2,
-    "MedCity News": 3,
+    "Y Combinator": 168,
+    "Endpoints News": 1,
+    "MedCity News": 2,
     "BioPharma Dive": 1,
+    "STAT News": 1,
     "RockHealth": 2
   },
-  "count": 583,
+  "count": 581,
   "candidates": [
     {
       "name": "1 point by d8niel 61 days ago [",
@@ -3137,19 +3138,6 @@
           "snippet": "Fluidigm | Software Automation Tester | Toronto (Markham) | ONSITE | Full-time Fluidigm creates innovative life science technologies designed to revolutionize b"
         }
       ]
-    },
-    {
-      "name": "Fort",
-      "website": "https://fort.cx",
-      "one_liner": "Strength Tracking Wearable",
-      "stage": "Early",
-      "batch": "Winter 2026",
-      "team_size": 4,
-      "location": "San Francisco, CA, USA",
-      "sources": [
-        "Y Combinator"
-      ],
-      "evidence": []
     },
     {
       "name": "Fortuna Health",
@@ -6506,6 +6494,25 @@
       "evidence": []
     },
     {
+      "name": "Opinion",
+      "website": "",
+      "one_liner": "Opinion: STAT+: Combined B.S./M.D. programs trap teenagers who aren’t ready to commit to medicine",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "STAT News"
+      ],
+      "evidence": [
+        {
+          "source": "STAT News",
+          "url": "https://www.statnews.com/2026/12/10/combined-bs-md-programs-commitment-medicine-mistake/?utm_campaign=rss",
+          "snippet": "Opinion: STAT+: Combined B.S./M.D. programs trap teenagers who aren’t ready to commit to medicine"
+        }
+      ]
+    },
+    {
       "name": "OpsTalent",
       "website": "",
       "one_liner": "OpsTalent | Angular Front End Developer| Full-time | Wroclaw, Poland OpsTalent is a software development & multi-lingual company created by young, ambitious and open for new challenges people as well as by experienced professionals, who are",
@@ -6789,6 +6796,19 @@
       "batch": "Winter 2024",
       "team_size": 3,
       "location": "San Francisco, CA, USA",
+      "sources": [
+        "Y Combinator"
+      ],
+      "evidence": []
+    },
+    {
+      "name": "Parallel",
+      "website": "https://www.beparallel.com/",
+      "one_liner": "AI agents that run hospitals' hardest workflows",
+      "stage": "Growth",
+      "batch": "Winter 2024",
+      "team_size": 40,
+      "location": "Paris, Île-de-France, France",
       "sources": [
         "Y Combinator"
       ],
@@ -8834,25 +8854,6 @@
       ]
     },
     {
-      "name": "Startup",
-      "website": "",
-      "one_liner": "Startup Raises $3.3M to Expand Access to Health Benefits for Hospitality Workers",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "MedCity News"
-      ],
-      "evidence": [
-        {
-          "source": "MedCity News",
-          "url": "https://medcitynews.com/2026/12/startup-raises-3-3m-to-expand-access-to-health-benefits-for-hospitality-workers/",
-          "snippet": "Startup Raises $3.3M to Expand Access to Health Benefits for Hospitality Workers"
-        }
-      ]
-    },
-    {
       "name": "Stasis Labs",
       "website": "",
       "one_liner": "Stasis Labs |  https://www.stasislabs.com  | Onsite Bangalore, India or Los Angeles, USA Up to 75% of injuries and deaths in hospitals happen to patients who lack continuous monitoring technology. Existing solutions are expensive and comple",
@@ -9517,19 +9518,6 @@
       ]
     },
     {
-      "name": "Trexo Robotics",
-      "website": "http://trexorobotics.com",
-      "one_liner": "Exoskeletons to help people walk, starting with children",
-      "stage": "Early",
-      "batch": "Winter 2019",
-      "team_size": 30,
-      "location": "Toronto, ON, Canada",
-      "sources": [
-        "Y Combinator"
-      ],
-      "evidence": []
-    },
-    {
       "name": "Trialspark",
       "website": "",
       "one_liner": "Trialspark | New York City / NYC | Full time | Full-stack developers |  https://www.trialspark.com  We're a software and technology company that helps accelerate the discovery of new drugs and medical treatments by reimagining the clinical",
@@ -10147,25 +10135,6 @@
         "Y Combinator"
       ],
       "evidence": []
-    },
-    {
-      "name": "Vivace",
-      "website": "",
-      "one_liner": "Vivace raises $140M to fund late-stage trials of mesothelioma drug",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "Endpoints News"
-      ],
-      "evidence": [
-        {
-          "source": "Endpoints News",
-          "url": "https://endpoints.news/vivace-raises-140m-to-fund-late-stage-trials-of-mesothelioma-drug/",
-          "snippet": "Vivace raises $140M to fund late-stage trials of mesothelioma drug"
-        }
-      ]
     },
     {
       "name": "Waterline Data (https://www.waterlinedata.com/)",
