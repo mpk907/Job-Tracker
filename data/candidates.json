@@ -1,15 +1,14 @@
 {
-  "generated_at": "2026-12-10T21:31:45Z",
+  "generated_at": "2026-12-11T22:33:41Z",
   "sources": {
     "HN Hiring": 408,
     "Y Combinator": 168,
-    "Endpoints News": 1,
-    "MedCity News": 2,
-    "BioPharma Dive": 1,
+    "MedCity News": 1,
+    "BioPharma Dive": 2,
     "STAT News": 1,
     "RockHealth": 2
   },
-  "count": 581,
+  "count": 580,
   "candidates": [
     {
       "name": "1 point by d8niel 61 days ago [",
@@ -953,25 +952,6 @@
           "source": "HN Hiring",
           "url": "https://news.ycombinator.com/item?id=15384262#15391479",
           "snippet": "BigchainDB | Python - Decentralized Software Engineer| Berlin, Germany | Full-time ONSITE |  http://www.bigchaindb.com  BigchainDB is a leader in the blockchain"
-        }
-      ]
-    },
-    {
-      "name": "biotech Enara",
-      "website": "",
-      "one_liner": "biotech Enara lands $117M for T cell engagers",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "Endpoints News"
-      ],
-      "evidence": [
-        {
-          "source": "Endpoints News",
-          "url": "https://endpoints.news/uk-biotech-enara-lands-117m-for-t-cell-engagers/",
-          "snippet": "biotech Enara lands $117M for T cell engagers"
         }
       ]
     },
@@ -3079,25 +3059,6 @@
           "source": "HN Hiring",
           "url": "https://news.ycombinator.com/item?id=9812245#9813708",
           "snippet": "Flexport | San Francisco Flexport is a platform for global trade. We make it easier for the next generation of brands to get their products to market. Paul Grah"
-        }
-      ]
-    },
-    {
-      "name": "Flo Health",
-      "website": "",
-      "one_liner": "Flo Health Acquires Elektra Health, Partners with Hello Alpha",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "MedCity News"
-      ],
-      "evidence": [
-        {
-          "source": "MedCity News",
-          "url": "https://medcitynews.com/2026/12/flo-health-acquires-elektra-health-partners-with-hello-alpha/",
-          "snippet": "Flo Health Acquires Elektra Health, Partners with Hello Alpha"
         }
       ]
     },
@@ -6153,6 +6114,25 @@
       ]
     },
     {
+      "name": "Niroda Therapeutics",
+      "website": "",
+      "one_liner": "STAT+: Niroda Therapeutics launches with $195 million to rival Vertex’s Journavx with new pain drugs",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "STAT News"
+      ],
+      "evidence": [
+        {
+          "source": "STAT News",
+          "url": "https://www.statnews.com/2026/12/11/niroda-therapeutics-non-opioid-pain-drugs-rival-vertex-journavx/?utm_campaign=rss",
+          "snippet": "STAT+: Niroda Therapeutics launches with $195 million to rival Vertex’s Journavx with new pain drugs"
+        }
+      ]
+    },
+    {
       "name": "Nomad Health",
       "website": "",
       "one_liner": "Nomad Health | Software Engineers | New York, NY and Charlotte, NC | Full-Time, REMOTE available * Help Nomad put clinicians on the front lines of the battle against COVID-19. * Nomad Health is changing the way nurses and doctors find work.",
@@ -6492,25 +6472,6 @@
         "Y Combinator"
       ],
       "evidence": []
-    },
-    {
-      "name": "Opinion",
-      "website": "",
-      "one_liner": "Opinion: STAT+: Combined B.S./M.D. programs trap teenagers who aren’t ready to commit to medicine",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "STAT News"
-      ],
-      "evidence": [
-        {
-          "source": "STAT News",
-          "url": "https://www.statnews.com/2026/12/10/combined-bs-md-programs-commitment-medicine-mistake/?utm_campaign=rss",
-          "snippet": "Opinion: STAT+: Combined B.S./M.D. programs trap teenagers who aren’t ready to commit to medicine"
-        }
-      ]
     },
     {
       "name": "OpsTalent",
@@ -9406,6 +9367,25 @@
           "source": "HN Hiring",
           "url": "https://news.ycombinator.com/item?id=22665398#22676294",
           "snippet": "This looks useful, but by \"100% remote\" you don't mean companies that are remote-only, do you? I ask because at least one company I saw here (Eleanor Health) th"
+        }
+      ]
+    },
+    {
+      "name": "This week in charts",
+      "website": "",
+      "one_liner": "This week in charts: the year in biotech M&A and IPOs",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "BioPharma Dive"
+      ],
+      "evidence": [
+        {
+          "source": "BioPharma Dive",
+          "url": "https://www.biopharmadive.com/news/biotech-charts-2026-deals-ipos-mergers-acquisitions/876598/",
+          "snippet": "This week in charts: the year in biotech M&A and IPOs"
         }
       ]
     },
