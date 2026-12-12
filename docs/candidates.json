@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-11T22:33:41Z",
+  "generated_at": "2026-12-12T21:11:02Z",
   "sources": {
     "HN Hiring": 408,
-    "Y Combinator": 168,
-    "MedCity News": 1,
+    "Y Combinator": 170,
+    "MedCity News": 2,
     "BioPharma Dive": 2,
     "STAT News": 1,
     "RockHealth": 2
   },
-  "count": 580,
+  "count": 583,
   "candidates": [
     {
       "name": "1 point by d8niel 61 days ago [",
@@ -846,6 +846,19 @@
           "snippet": "Bayes Impact | Project Development Lead | San Francisco, CA | ONSITE Bayes Impact is a technology nonprofit that uses data science to solve pressing social chal"
         }
       ]
+    },
+    {
+      "name": "Before Health",
+      "website": "https://before.co",
+      "one_liner": "Building the last wearable.",
+      "stage": "Early",
+      "batch": "Winter 2027",
+      "team_size": 2,
+      "location": "San Francisco, CA, USA",
+      "sources": [
+        "Y Combinator"
+      ],
+      "evidence": []
     },
     {
       "name": "BeHealth Solutions",
@@ -3569,10 +3582,10 @@
     {
       "name": "Gusto",
       "website": "https://gusto.com",
-      "one_liner": "Provides growing businesses with everything to take care of their team",
+      "one_liner": "Growing the small business economy with technology and heart",
       "stage": "Growth",
       "batch": "Winter 2012",
-      "team_size": 2400,
+      "team_size": 3000,
       "location": "San Francisco, CA, USA",
       "sources": [
         "Y Combinator",
@@ -8166,6 +8179,19 @@
       ]
     },
     {
+      "name": "Semiotic",
+      "website": "http://semiotic.com",
+      "one_liner": "Life-saving technology for the elderly.",
+      "stage": "Early",
+      "batch": "Fall 2025",
+      "team_size": 2,
+      "location": "San Francisco, CA, USA",
+      "sources": [
+        "Y Combinator"
+      ],
+      "evidence": []
+    },
+    {
       "name": "Sempre Health",
       "website": "",
       "one_liner": "Sempre Health | Backend/Full-Stack Engineer | San Francisco, CA | ONSITE Full-time |  https://www.semprehealth.com/  +  https://angel.co/sempre-health  Referral bonus: $10k cash for referral to candidate who ends up joining Sempre At Sempre",
@@ -8863,6 +8889,25 @@
       ]
     },
     {
+      "name": "Stellarus",
+      "website": "",
+      "one_liner": "Stellarus Launches Marketplace to Connect Health Plans to Care Solutions",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "MedCity News"
+      ],
+      "evidence": [
+        {
+          "source": "MedCity News",
+          "url": "https://medcitynews.com/2026/12/stellarus-launches-marketplace-to-connect-health-plans-to-care-solutions/",
+          "snippet": "Stellarus Launches Marketplace to Connect Health Plans to Care Solutions"
+        }
+      ]
+    },
+    {
       "name": "Strateos (YC W15)",
       "website": "",
       "one_liner": "Strateos (YC W15) | Backend engineer, Full-Stack Engineer, Frontend Engineer, Principal Architect, Site Reliability Engineer Menlo Park, CA |  https://strateos.com  | ONSITE Strateos is creating a fully automated, integrated, and programmat",
@@ -9233,10 +9278,10 @@
     {
       "name": "Tennr",
       "website": "https://www.tennr.com",
-      "one_liner": "Fast, Transparent Patient Experiences",
+      "one_liner": "Frictionless patient flow",
       "stage": "Growth",
       "batch": "Winter 2023",
-      "team_size": 205,
+      "team_size": 302,
       "location": "New York City, NY, USA",
       "sources": [
         "Y Combinator"
