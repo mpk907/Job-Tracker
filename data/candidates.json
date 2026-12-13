@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T21:11:02Z",
+  "generated_at": "2026-12-13T20:31:19Z",
   "sources": {
     "HN Hiring": 408,
-    "Y Combinator": 170,
-    "MedCity News": 2,
+    "Y Combinator": 171,
     "BioPharma Dive": 2,
     "STAT News": 1,
-    "RockHealth": 2
+    "RockHealth": 2,
+    "MedCity News": 1
   },
   "count": 583,
   "candidates": [
@@ -965,25 +965,6 @@
           "source": "HN Hiring",
           "url": "https://news.ycombinator.com/item?id=15384262#15391479",
           "snippet": "BigchainDB | Python - Decentralized Software Engineer| Berlin, Germany | Full-time ONSITE |  http://www.bigchaindb.com  BigchainDB is a leader in the blockchain"
-        }
-      ]
-    },
-    {
-      "name": "Blackbird Health",
-      "website": "",
-      "one_liner": "Blackbird Health Raises $32M to Advance Pediatric Mental Health Support",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "MedCity News"
-      ],
-      "evidence": [
-        {
-          "source": "MedCity News",
-          "url": "https://medcitynews.com/2026/12/blackbird-health-raises-32m-to-advance-pediatric-mental-health-support/",
-          "snippet": "Blackbird Health Raises $32M to Advance Pediatric Mental Health Support"
         }
       ]
     },
@@ -5767,6 +5748,19 @@
       ]
     },
     {
+      "name": "Miracle",
+      "website": "http://www.miracleml.com",
+      "one_liner": "Accelerate clinical trials with real-time, actionable insights",
+      "stage": "Early",
+      "batch": "Winter 2023",
+      "team_size": 7,
+      "location": "San Francisco, CA, USA",
+      "sources": [
+        "Y Combinator"
+      ],
+      "evidence": []
+    },
+    {
       "name": "Modern Health",
       "website": "https://www.modernhealth.com/",
       "one_liner": "A mental health benefits platform for employers.",
@@ -6218,10 +6212,10 @@
     {
       "name": "Nourish",
       "website": "https://nourish.com",
-      "one_liner": "Telehealth dietitians covered by insurance",
+      "one_liner": "Virtual lifestyle medicine practice",
       "stage": "Growth",
       "batch": "Winter 2021",
-      "team_size": 250,
+      "team_size": 400,
       "location": "New York City, NY, USA",
       "sources": [
         "Y Combinator"
