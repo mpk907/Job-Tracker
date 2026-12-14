@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-13T22:37:38Z",
+  "generated_at": "2026-12-14T23:40:28Z",
   "sources": {
     "HN Hiring": 408,
     "Y Combinator": 171,
-    "BioPharma Dive": 2,
     "STAT News": 1,
     "RockHealth": 2,
-    "MedCity News": 1
+    "MedCity News": 1,
+    "BioPharma Dive": 1
   },
-  "count": 583,
+  "count": 582,
   "candidates": [
     {
       "name": "1 point by d8niel 61 days ago [",
@@ -3279,25 +3279,6 @@
       ]
     },
     {
-      "name": "gene therapy biotech",
-      "website": "",
-      "one_liner": "A gene therapy biotech debuts with a MASH-targeting treatment",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "BioPharma Dive"
-      ],
-      "evidence": [
-        {
-          "source": "BioPharma Dive",
-          "url": "https://www.biopharmadive.com/news/source-bio-gene-therapy-mash-fgf21/876771/",
-          "snippet": "A gene therapy biotech debuts with a MASH-targeting treatment"
-        }
-      ]
-    },
-    {
       "name": "General Proximity",
       "website": "https://www.generalproximity.bio/",
       "one_liner": "The next generation of induced-proximity medicines.",
@@ -5718,7 +5699,7 @@
     {
       "name": "MindFi",
       "website": "https://www.mindfi.co",
-      "one_liner": "Transforming Mental Health for Corporate Asia",
+      "one_liner": "A modern mental health platform for global and distributed teams",
       "stage": "Early",
       "batch": "Summer 2021",
       "team_size": 25,
@@ -6121,25 +6102,6 @@
       ]
     },
     {
-      "name": "Niroda Therapeutics",
-      "website": "",
-      "one_liner": "STAT+: Niroda Therapeutics launches with $195 million to rival Vertex’s Journavx with new pain drugs",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "STAT News"
-      ],
-      "evidence": [
-        {
-          "source": "STAT News",
-          "url": "https://www.statnews.com/2026/12/11/niroda-therapeutics-non-opioid-pain-drugs-rival-vertex-journavx/?utm_campaign=rss",
-          "snippet": "STAT+: Niroda Therapeutics launches with $195 million to rival Vertex’s Journavx with new pain drugs"
-        }
-      ]
-    },
-    {
       "name": "Nomad Health",
       "website": "",
       "one_liner": "Nomad Health | Software Engineers | New York, NY and Charlotte, NC | Full-Time, REMOTE available * Help Nomad put clinicians on the front lines of the battle against COVID-19. * Nomad Health is changing the way nurses and doctors find work.",
@@ -6479,6 +6441,25 @@
         "Y Combinator"
       ],
       "evidence": []
+    },
+    {
+      "name": "Opinion",
+      "website": "",
+      "one_liner": "Opinion: Invivyd CEO: The measles discussion-to-innovation ratio is all wrong",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "STAT News"
+      ],
+      "evidence": [
+        {
+          "source": "STAT News",
+          "url": "https://www.statnews.com/2026/12/14/measles-vaccine-alternatives-monoclonal-antibodies-invivyd-oped/?utm_campaign=rss",
+          "snippet": "Opinion: Invivyd CEO: The measles discussion-to-innovation ratio is all wrong"
+        }
+      ]
     },
     {
       "name": "OpsTalent",
@@ -7855,10 +7836,10 @@
     {
       "name": "Rovi Health",
       "website": "https://www.rovi.health",
-      "one_liner": "AI healthcare concierge for employees",
+      "one_liner": "Clinical intelligence for employer health plans",
       "stage": "Early",
       "batch": "Fall 2025",
-      "team_size": 3,
+      "team_size": 10,
       "location": "New York City, NY, USA",
       "sources": [
         "Y Combinator"
