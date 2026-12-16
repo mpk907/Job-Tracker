@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-14T23:40:28Z",
+  "generated_at": "2026-12-16T01:42:44Z",
   "sources": {
     "HN Hiring": 408,
     "Y Combinator": 171,
+    "Endpoints News": 2,
     "STAT News": 1,
     "RockHealth": 2,
-    "MedCity News": 1,
-    "BioPharma Dive": 1
+    "MedCity News": 1
   },
-  "count": 582,
+  "count": 583,
   "candidates": [
     {
       "name": "1 point by d8niel 61 days ago [",
@@ -694,6 +694,25 @@
         "Y Combinator"
       ],
       "evidence": []
+    },
+    {
+      "name": "Arul Health",
+      "website": "",
+      "one_liner": "Arul Health raises $2M to build a personal AI assistant for chronic care",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "Endpoints News"
+      ],
+      "evidence": [
+        {
+          "source": "Endpoints News",
+          "url": "https://endpoints.news/arul-health-raises-2m-to-build-a-personal-ai-assistant-for-chronic-care/",
+          "snippet": "Arul Health raises $2M to build a personal AI assistant for chronic care"
+        }
+      ]
     },
     {
       "name": "Asha Health",
@@ -4412,6 +4431,25 @@
       "evidence": []
     },
     {
+      "name": "J&J",
+      "website": "",
+      "one_liner": "J&J debuts CALR drug; Immunome slips; Oruka's $500M offering",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "Endpoints News"
+      ],
+      "evidence": [
+        {
+          "source": "Endpoints News",
+          "url": "https://endpoints.news/j-immunome-slips-orukas-500m-offering/",
+          "snippet": "J&J debuts CALR drug; Immunome slips; Oruka's $500M offering"
+        }
+      ]
+    },
+    {
       "name": "Jane",
       "website": "",
       "one_liner": "Jane | Santa Cruz, CA | Onsite |  https://www.iheartjane.com  | Will relocate Jane Technologies, Inc. has developed the cannabis industry's first real-time marketplace, where consumers can discover and order cannabis online. We believe in t",
@@ -6445,7 +6483,7 @@
     {
       "name": "Opinion",
       "website": "",
-      "one_liner": "Opinion: Invivyd CEO: The measles discussion-to-innovation ratio is all wrong",
+      "one_liner": "Opinion: Medical school should split into physician and surgery tracks",
       "stage": null,
       "batch": null,
       "team_size": null,
@@ -6456,8 +6494,8 @@
       "evidence": [
         {
           "source": "STAT News",
-          "url": "https://www.statnews.com/2026/12/14/measles-vaccine-alternatives-monoclonal-antibodies-invivyd-oped/?utm_campaign=rss",
-          "snippet": "Opinion: Invivyd CEO: The measles discussion-to-innovation ratio is all wrong"
+          "url": "https://www.statnews.com/2026/12/15/medical-school-physician-surgery-tracks-proposal/?utm_campaign=rss",
+          "snippet": "Opinion: Medical school should split into physician and surgery tracks"
         }
       ]
     },
@@ -9387,25 +9425,6 @@
           "source": "HN Hiring",
           "url": "https://news.ycombinator.com/item?id=22665398#22676294",
           "snippet": "This looks useful, but by \"100% remote\" you don't mean companies that are remote-only, do you? I ask because at least one company I saw here (Eleanor Health) th"
-        }
-      ]
-    },
-    {
-      "name": "This week in charts",
-      "website": "",
-      "one_liner": "This week in charts: the year in biotech M&A and IPOs",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "BioPharma Dive"
-      ],
-      "evidence": [
-        {
-          "source": "BioPharma Dive",
-          "url": "https://www.biopharmadive.com/news/biotech-charts-2026-deals-ipos-mergers-acquisitions/876598/",
-          "snippet": "This week in charts: the year in biotech M&A and IPOs"
         }
       ]
     },
