@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-16T01:42:44Z",
+  "generated_at": "2026-12-16T16:25:34Z",
   "sources": {
     "HN Hiring": 408,
-    "Y Combinator": 171,
+    "Y Combinator": 169,
     "Endpoints News": 2,
     "STAT News": 1,
     "RockHealth": 2,
     "MedCity News": 1
   },
-  "count": 583,
+  "count": 581,
   "candidates": [
     {
       "name": "1 point by d8niel 61 days ago [",
@@ -986,6 +986,19 @@
           "snippet": "BigchainDB | Python - Decentralized Software Engineer| Berlin, Germany | Full-time ONSITE |  http://www.bigchaindb.com  BigchainDB is a leader in the blockchain"
         }
       ]
+    },
+    {
+      "name": "BioRender",
+      "website": "https://www.biorender.com",
+      "one_liner": "Visual source of truth for science and medicine",
+      "stage": "Early",
+      "batch": "Winter 2018",
+      "team_size": 250,
+      "location": "Toronto, ON, Canada; Remote",
+      "sources": [
+        "Y Combinator"
+      ],
+      "evidence": []
     },
     {
       "name": "Blink Health",
@@ -6223,6 +6236,19 @@
       "evidence": []
     },
     {
+      "name": "Novelcare",
+      "website": "https://www.novelcare.com",
+      "one_liner": "Empowering every doctor and every patient to participate in research",
+      "stage": "Early",
+      "batch": "Winter 2023",
+      "team_size": 5,
+      "location": "New York City, NY, USA; Remote",
+      "sources": [
+        "Y Combinator"
+      ],
+      "evidence": []
+    },
+    {
       "name": "Novoflow",
       "website": "https://www.novoflow.io/",
       "one_liner": "Computer-using agents for healthcare operations",
@@ -6483,7 +6509,7 @@
     {
       "name": "Opinion",
       "website": "",
-      "one_liner": "Opinion: Medical school should split into physician and surgery tracks",
+      "one_liner": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it",
       "stage": null,
       "batch": null,
       "team_size": null,
@@ -6492,6 +6518,16 @@
         "STAT News"
       ],
       "evidence": [
+        {
+          "source": "STAT News",
+          "url": "https://www.statnews.com/2026/12/16/pennsylvania-measles-outbreak-vaccination-public-health-trust-debra-bogen/?utm_campaign=rss",
+          "snippet": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it"
+        },
+        {
+          "source": "STAT News",
+          "url": "https://www.statnews.com/2026/12/16/ai-ocd-doctor-openevidence-judgment-reassurance-seeking/?utm_campaign=rss",
+          "snippet": "Opinion: What my OCD taught me about doctoring in the age of AI"
+        },
         {
           "source": "STAT News",
           "url": "https://www.statnews.com/2026/12/15/medical-school-physician-surgery-tracks-proposal/?utm_campaign=rss",
@@ -7057,19 +7093,6 @@
       "evidence": []
     },
     {
-      "name": "Plena Health",
-      "website": "https://www.plena.health/",
-      "one_liner": "Plena is the AI operating system for specialty medical practices",
-      "stage": "Early",
-      "batch": "Spring 2026",
-      "team_size": null,
-      "location": "San Francisco, CA, USA",
-      "sources": [
-        "Y Combinator"
-      ],
-      "evidence": []
-    },
-    {
       "name": "Plex Research",
       "website": "",
       "one_liner": "Plex Research | Boston, MA | Onsite | Full-Time | Visa | Plex Research is the Boston area startup working on technology to fundamentally change how new drugs are discovered. Our team has decades of experience in drug discovery, cheminformat",
@@ -7170,19 +7193,6 @@
           "snippet": "Position:Designer OR Back-End Engineers | Alar Software | Chicago, IL | Full-time, ONSITE | Salary range: $80,000.00 - $160,000.00 + options based on experience"
         }
       ]
-    },
-    {
-      "name": "PostEra",
-      "website": "https://postera.ai/",
-      "one_liner": "PostEra is building an AI-first biotech. We use Proton, our AI…",
-      "stage": "Growth",
-      "batch": "Winter 2020",
-      "team_size": 40,
-      "location": "Boston, MA, USA",
-      "sources": [
-        "Y Combinator"
-      ],
-      "evidence": []
     },
     {
       "name": "Postie",
@@ -7309,19 +7319,6 @@
           "snippet": "Private | Los Angeles, CA REMOTE OR LOCAL | Ecommerce Full Stack We're a cannabis manufacturing and distribution firm that's been in business since 2013. Compan"
         }
       ]
-    },
-    {
-      "name": "Probably Genetic",
-      "website": "https://www.probablygenetic.com/",
-      "one_liner": "Patient Intelligence Platform for Genetic Disease ",
-      "stage": "Growth",
-      "batch": "Winter 2019",
-      "team_size": 17,
-      "location": "San Francisco, CA, USA",
-      "sources": [
-        "Y Combinator"
-      ],
-      "evidence": []
     },
     {
       "name": "Prosper",
@@ -8192,19 +8189,6 @@
       ]
     },
     {
-      "name": "Semiotic",
-      "website": "http://semiotic.com",
-      "one_liner": "Life-saving technology for the elderly.",
-      "stage": "Early",
-      "batch": "Fall 2025",
-      "team_size": 2,
-      "location": "San Francisco, CA, USA",
-      "sources": [
-        "Y Combinator"
-      ],
-      "evidence": []
-    },
-    {
       "name": "Sempre Health",
       "website": "",
       "one_liner": "Sempre Health | Backend/Full-Stack Engineer | San Francisco, CA | ONSITE Full-time |  https://www.semprehealth.com/  +  https://angel.co/sempre-health  Referral bonus: $10k cash for referral to candidate who ends up joining Sempre At Sempre",
@@ -8532,7 +8516,7 @@
     {
       "name": "SiPhox Health",
       "website": "https://www.siphoxhealth.com",
-      "one_liner": "At-Home health monitoring with silicon photonic chips for data centers",
+      "one_liner": "Nespresso for home blood testing",
       "stage": "Early",
       "batch": "Summer 2020",
       "team_size": 63,
@@ -9007,7 +8991,7 @@
       "one_liner": "Artificial Intelligence for your medical billing team",
       "stage": "Early",
       "batch": "Summer 2024",
-      "team_size": 2,
+      "team_size": 12,
       "location": "San Francisco, CA, USA; Remote",
       "sources": [
         "Y Combinator"
