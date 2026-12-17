@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-16T16:25:34Z",
+  "generated_at": "2026-12-17T12:02:16Z",
   "sources": {
     "HN Hiring": 408,
-    "Y Combinator": 169,
-    "Endpoints News": 2,
+    "Y Combinator": 170,
+    "Endpoints News": 1,
+    "MedCity News": 3,
     "STAT News": 1,
-    "RockHealth": 2,
-    "MedCity News": 1
+    "RockHealth": 2
   },
-  "count": 581,
+  "count": 583,
   "candidates": [
     {
       "name": "1 point by d8niel 61 days ago [",
@@ -694,25 +694,6 @@
         "Y Combinator"
       ],
       "evidence": []
-    },
-    {
-      "name": "Arul Health",
-      "website": "",
-      "one_liner": "Arul Health raises $2M to build a personal AI assistant for chronic care",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "Endpoints News"
-      ],
-      "evidence": [
-        {
-          "source": "Endpoints News",
-          "url": "https://endpoints.news/arul-health-raises-2m-to-build-a-personal-ai-assistant-for-chronic-care/",
-          "snippet": "Arul Health raises $2M to build a personal AI assistant for chronic care"
-        }
-      ]
     },
     {
       "name": "Asha Health",
@@ -2679,6 +2660,44 @@
       ]
     },
     {
+      "name": "Elevance",
+      "website": "",
+      "one_liner": "Elevance introduces new health plan that ditches deductibles and copays",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "Endpoints News"
+      ],
+      "evidence": [
+        {
+          "source": "Endpoints News",
+          "url": "https://endpoints.news/elevance-introduces-new-health-plan-that-ditches-deductibles-and-copays/",
+          "snippet": "Elevance introduces new health plan that ditches deductibles and copays"
+        }
+      ]
+    },
+    {
+      "name": "Elevance Health",
+      "website": "",
+      "one_liner": "Elevance Health Launches Alternative Health Plan",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "MedCity News"
+      ],
+      "evidence": [
+        {
+          "source": "MedCity News",
+          "url": "https://medcitynews.com/2026/12/elevance-health-launches-alternative-health-plan/",
+          "snippet": "Elevance Health Launches Alternative Health Plan"
+        }
+      ]
+    },
+    {
       "name": "Elevate (Apple App of the Year 2014)",
       "website": "",
       "one_liner": "Elevate (Apple App of the Year 2014) | iOS Engineer | San Francisco, CA | Onsite | elevateapp.com Elevate is a cognitive training tool that was the recipient of Apple's App of the Year award and Google's Editors' Choice distinction. It has",
@@ -4442,25 +4461,6 @@
         "Y Combinator"
       ],
       "evidence": []
-    },
-    {
-      "name": "J&J",
-      "website": "",
-      "one_liner": "J&J debuts CALR drug; Immunome slips; Oruka's $500M offering",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "Endpoints News"
-      ],
-      "evidence": [
-        {
-          "source": "Endpoints News",
-          "url": "https://endpoints.news/j-immunome-slips-orukas-500m-offering/",
-          "snippet": "J&J debuts CALR drug; Immunome slips; Oruka's $500M offering"
-        }
-      ]
     },
     {
       "name": "Jane",
@@ -6509,7 +6509,7 @@
     {
       "name": "Opinion",
       "website": "",
-      "one_liner": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it",
+      "one_liner": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?",
       "stage": null,
       "batch": null,
       "team_size": null,
@@ -6520,6 +6520,16 @@
       "evidence": [
         {
           "source": "STAT News",
+          "url": "https://www.statnews.com/2026/12/17/family-medicine-medical-school-lifestyle-specialty-primary-care-shortage/?utm_campaign=rss",
+          "snippet": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?"
+        },
+        {
+          "source": "STAT News",
+          "url": "https://www.statnews.com/2026/12/17/ms-invisible-disability-broken-leg-story-diagnosis/?utm_campaign=rss",
+          "snippet": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness"
+        },
+        {
+          "source": "STAT News",
           "url": "https://www.statnews.com/2026/12/16/pennsylvania-measles-outbreak-vaccination-public-health-trust-debra-bogen/?utm_campaign=rss",
           "snippet": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it"
         },
@@ -6527,11 +6537,6 @@
           "source": "STAT News",
           "url": "https://www.statnews.com/2026/12/16/ai-ocd-doctor-openevidence-judgment-reassurance-seeking/?utm_campaign=rss",
           "snippet": "Opinion: What my OCD taught me about doctoring in the age of AI"
-        },
-        {
-          "source": "STAT News",
-          "url": "https://www.statnews.com/2026/12/15/medical-school-physician-surgery-tracks-proposal/?utm_campaign=rss",
-          "snippet": "Opinion: Medical school should split into physician and surgery tracks"
         }
       ]
     },
@@ -7214,6 +7219,19 @@
       ]
     },
     {
+      "name": "Prana",
+      "website": "https://pranadoc.com",
+      "one_liner": "An AI primary care doctor in your pocket",
+      "stage": "Early",
+      "batch": "Winter 2026",
+      "team_size": 7,
+      "location": "San Francisco, CA, USA",
+      "sources": [
+        "Y Combinator"
+      ],
+      "evidence": []
+    },
+    {
       "name": "Preload",
       "website": "https://preload.ai",
       "one_liner": "The physical intelligence layer for surgery",
@@ -7635,6 +7653,25 @@
           "source": "HN Hiring",
           "url": "https://news.ycombinator.com/item?id=12846216#12846959",
           "snippet": "Remote | Senior PHP Engineer We are looking for Full-Stack Engineer with more than 3 years of experience with PHP. Perks: - Health insurance - Learning budget -"
+        }
+      ]
+    },
+    {
+      "name": "Report",
+      "website": "",
+      "one_liner": "Report: Frontier AI Models Practicing Medicine Fail Most of the Time",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "MedCity News"
+      ],
+      "evidence": [
+        {
+          "source": "MedCity News",
+          "url": "https://medcitynews.com/2026/12/report-frontier-ai-models-practicing-medicine-fail-most-of-the-time/",
+          "snippet": "Report: Frontier AI Models Practicing Medicine Fail Most of the Time"
         }
       ]
     },
