@@ -1,14 +1,15 @@
 {
-  "generated_at": "2026-12-17T12:02:16Z",
+  "generated_at": "2026-12-18T11:43:33Z",
   "sources": {
     "HN Hiring": 408,
     "Y Combinator": 170,
+    "MedCity News": 4,
     "Endpoints News": 1,
-    "MedCity News": 3,
+    "BioPharma Dive": 1,
     "STAT News": 1,
     "RockHealth": 2
   },
-  "count": 583,
+  "count": 585,
   "candidates": [
     {
       "name": "1 point by d8niel 61 days ago [",
@@ -254,6 +255,25 @@
         "Y Combinator"
       ],
       "evidence": []
+    },
+    {
+      "name": "Airfield Bio",
+      "website": "",
+      "one_liner": "Airfield Bio Launches With $285M for Clinical Trials of Dual-Targeting COPD, Asthma Drug",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "MedCity News"
+      ],
+      "evidence": [
+        {
+          "source": "MedCity News",
+          "url": "https://medcitynews.com/2026/12/airfield-bio-copd-asthma-inflammation-bispecific-antibody-tslp-il-33/",
+          "snippet": "Airfield Bio Launches With $285M for Clinical Trials of Dual-Targeting COPD, Asthma Drug"
+        }
+      ]
     },
     {
       "name": "akira.md",
@@ -2569,7 +2589,7 @@
       "name": "Eight Sleep",
       "website": "http://eightsleep.com",
       "one_liner": "The sleep fitness company.",
-      "stage": "Growth",
+      "stage": "Early",
       "batch": "Summer 2015",
       "team_size": 100,
       "location": "New York City, NY, USA; New York, NY, USA; Remote",
@@ -3149,9 +3169,9 @@
       "name": "Fortuna Health",
       "website": "https://fortunahealth.com/",
       "one_liner": "TurboTax for Medicaid",
-      "stage": "Growth",
+      "stage": "Early",
       "batch": "Summer 2023",
-      "team_size": 29,
+      "team_size": 40,
       "location": "New York City, NY, USA",
       "sources": [
         "Y Combinator"
@@ -3250,6 +3270,25 @@
           "source": "HN Hiring",
           "url": "https://news.ycombinator.com/item?id=13541679#13544172",
           "snippet": "FreshBooks | Full Stack/Mobile (iOS) | Toronto, Canada | FULL-TIME, ONSITE FreshBooks is seeking skilled mobile developers who have experience developing applic"
+        }
+      ]
+    },
+    {
+      "name": "From royalties to clinical riches",
+      "website": "",
+      "one_liner": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "BioPharma Dive"
+      ],
+      "evidence": [
+        {
+          "source": "BioPharma Dive",
+          "url": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/",
+          "snippet": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future"
         }
       ]
     },
@@ -5785,7 +5824,7 @@
       "one_liner": "Accelerate clinical trials with real-time, actionable insights",
       "stage": "Early",
       "batch": "Winter 2023",
-      "team_size": 7,
+      "team_size": 8,
       "location": "San Francisco, CA, USA",
       "sources": [
         "Y Combinator"
@@ -6241,8 +6280,8 @@
       "one_liner": "Empowering every doctor and every patient to participate in research",
       "stage": "Early",
       "batch": "Winter 2023",
-      "team_size": 5,
-      "location": "New York City, NY, USA; Remote",
+      "team_size": 12,
+      "location": "New York City, NY, USA",
       "sources": [
         "Y Combinator"
       ],
@@ -6509,7 +6548,7 @@
     {
       "name": "Opinion",
       "website": "",
-      "one_liner": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?",
+      "one_liner": "Opinion: STAT+: Patrick J. Kennedy: We must measure mental health care by whether people get better",
       "stage": null,
       "batch": null,
       "team_size": null,
@@ -6520,6 +6559,16 @@
       "evidence": [
         {
           "source": "STAT News",
+          "url": "https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss",
+          "snippet": "Opinion: STAT+: Patrick J. Kennedy: We must measure mental health care by whether people get better"
+        },
+        {
+          "source": "STAT News",
+          "url": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss",
+          "snippet": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this"
+        },
+        {
+          "source": "STAT News",
           "url": "https://www.statnews.com/2026/12/17/family-medicine-medical-school-lifestyle-specialty-primary-care-shortage/?utm_campaign=rss",
           "snippet": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?"
         },
@@ -6527,16 +6576,6 @@
           "source": "STAT News",
           "url": "https://www.statnews.com/2026/12/17/ms-invisible-disability-broken-leg-story-diagnosis/?utm_campaign=rss",
           "snippet": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness"
-        },
-        {
-          "source": "STAT News",
-          "url": "https://www.statnews.com/2026/12/16/pennsylvania-measles-outbreak-vaccination-public-health-trust-debra-bogen/?utm_campaign=rss",
-          "snippet": "Opinion: Pennsylvania is at the center of the measles outbreak. Here’s how we’re fighting it"
-        },
-        {
-          "source": "STAT News",
-          "url": "https://www.statnews.com/2026/12/16/ai-ocd-doctor-openevidence-judgment-reassurance-seeking/?utm_campaign=rss",
-          "snippet": "Opinion: What my OCD taught me about doctoring in the age of AI"
         }
       ]
     },
@@ -8640,6 +8679,25 @@
       ]
     },
     {
+      "name": "Smirk Health",
+      "website": "",
+      "one_liner": "Smirk Health Raises $12M to Put Individuals at the Center of Health Benefits",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "MedCity News"
+      ],
+      "evidence": [
+        {
+          "source": "MedCity News",
+          "url": "https://medcitynews.com/2026/12/smirk-health-raises-12m-to-put-individuals-at-the-center-of-health-benefits/",
+          "snippet": "Smirk Health Raises $12M to Put Individuals at the Center of Health Benefits"
+        }
+      ]
+    },
+    {
       "name": "Software Engineer (Back End)",
       "website": "",
       "one_liner": "Software Engineer (Back End) | CareMessage (YC W14) | REMOTE | FullTime\nCareMessage is looking for a Software Engineer with Ruby on Rails experience to help build and maintain our web platform that streamlines care management and delivers i",
@@ -8919,25 +8977,6 @@
           "source": "HN Hiring",
           "url": "https://news.ycombinator.com/item?id=11814828#11817842",
           "snippet": "Stealth Real Estate Startup | San Francisco, CA | Full-time | Onsite We are a well funded, stealth mode startup looking for the best talent in San Francisco. We"
-        }
-      ]
-    },
-    {
-      "name": "Stellarus",
-      "website": "",
-      "one_liner": "Stellarus Launches Marketplace to Connect Health Plans to Care Solutions",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "MedCity News"
-      ],
-      "evidence": [
-        {
-          "source": "MedCity News",
-          "url": "https://medcitynews.com/2026/12/stellarus-launches-marketplace-to-connect-health-plans-to-care-solutions/",
-          "snippet": "Stellarus Launches Marketplace to Connect Health Plans to Care Solutions"
         }
       ]
     },
