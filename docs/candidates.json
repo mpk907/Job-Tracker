@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T11:43:33Z",
+  "generated_at": "2026-12-19T11:09:38Z",
   "sources": {
     "HN Hiring": 408,
-    "Y Combinator": 170,
+    "Y Combinator": 169,
     "MedCity News": 4,
     "Endpoints News": 1,
-    "BioPharma Dive": 1,
+    "BioPharma Dive": 2,
     "STAT News": 1,
     "RockHealth": 2
   },
@@ -2589,7 +2589,7 @@
       "name": "Eight Sleep",
       "website": "http://eightsleep.com",
       "one_liner": "The sleep fitness company.",
-      "stage": "Early",
+      "stage": "Growth",
       "batch": "Summer 2015",
       "team_size": 100,
       "location": "New York City, NY, USA; New York, NY, USA; Remote",
@@ -3169,7 +3169,7 @@
       "name": "Fortuna Health",
       "website": "https://fortunahealth.com/",
       "one_liner": "TurboTax for Medicaid",
-      "stage": "Early",
+      "stage": "Growth",
       "batch": "Summer 2023",
       "team_size": 40,
       "location": "New York City, NY, USA",
@@ -4583,7 +4583,7 @@
       "stage": "Early",
       "batch": "Spring 2026",
       "team_size": 4,
-      "location": "London, England, United Kingdom",
+      "location": "San Francisco, CA, USA",
       "sources": [
         "Y Combinator"
       ],
@@ -5508,19 +5508,6 @@
       "batch": "Winter 2021",
       "team_size": 12,
       "location": "New York City, NY, USA; New York, NY, USA",
-      "sources": [
-        "Y Combinator"
-      ],
-      "evidence": []
-    },
-    {
-      "name": "Mederva",
-      "website": "https://medervahealth.com/",
-      "one_liner": "Longevity for the 99%.",
-      "stage": "Early",
-      "batch": "Winter 2022",
-      "team_size": 13,
-      "location": "San Francisco, CA, USA",
       "sources": [
         "Y Combinator"
       ],
@@ -6548,7 +6535,7 @@
     {
       "name": "Opinion",
       "website": "",
-      "one_liner": "Opinion: STAT+: Patrick J. Kennedy: We must measure mental health care by whether people get better",
+      "one_liner": "Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better",
       "stage": null,
       "batch": null,
       "team_size": null,
@@ -6560,22 +6547,12 @@
         {
           "source": "STAT News",
           "url": "https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss",
-          "snippet": "Opinion: STAT+: Patrick J. Kennedy: We must measure mental health care by whether people get better"
+          "snippet": "Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better"
         },
         {
           "source": "STAT News",
           "url": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss",
           "snippet": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this"
-        },
-        {
-          "source": "STAT News",
-          "url": "https://www.statnews.com/2026/12/17/family-medicine-medical-school-lifestyle-specialty-primary-care-shortage/?utm_campaign=rss",
-          "snippet": "Opinion: Family medicine is a lifestyle specialty. Why don’t medical schools see it that way?"
-        },
-        {
-          "source": "STAT News",
-          "url": "https://www.statnews.com/2026/12/17/ms-invisible-disability-broken-leg-story-diagnosis/?utm_campaign=rss",
-          "snippet": "Opinion: I have MS. When I broke my leg, I learned something about chronic illness"
         }
       ]
     },
@@ -8373,9 +8350,9 @@
       "evidence": []
     },
     {
-      "name": "Shape (ShapeScale)",
-      "website": "https://shapescale.com",
-      "one_liner": "ShapeScale is a personal 3D scanner and fitness tracker that…",
+      "name": "ShapeScale",
+      "website": "https://business.shapescale.com",
+      "one_liner": "3D body scanner for clinics, med spas, and gyms.",
       "stage": "Growth",
       "batch": "Summer 2015",
       "team_size": 7,
@@ -9489,6 +9466,25 @@
       ]
     },
     {
+      "name": "This week in charts",
+      "website": "",
+      "one_liner": "This week in charts: Which biotech VCs team up the most?",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "BioPharma Dive"
+      ],
+      "evidence": [
+        {
+          "source": "BioPharma Dive",
+          "url": "https://www.biopharmadive.com/news/biotech-charts-venture-capital-funding-2026-coinvestors/877282/",
+          "snippet": "This week in charts: Which biotech VCs team up the most?"
+        }
+      ]
+    },
+    {
       "name": "ThreeComma.io",
       "website": "",
       "one_liner": "ThreeComma.io - Devops Wizards | REMOTE, CONTRACTOR, FLEXIBLE  http://threecomma.io/jobs/  ThreeComma is dedicated to helping our customers improve efficiencies and reduce expenses relating to cloud services and storage. We leverage this ex",
@@ -10033,8 +10029,8 @@
     {
       "name": "Verse Medical",
       "website": "http://versemedical.com/",
-      "one_liner": "AI-enabled ordering for medical equipment & supplies",
-      "stage": "Growth",
+      "one_liner": "AI that that turns care plans into delivered care",
+      "stage": "Early",
       "batch": "Summer 2018",
       "team_size": 250,
       "location": "New York City, NY, USA",
