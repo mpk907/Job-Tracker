@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:09:38Z",
+  "generated_at": "2026-12-20T11:20:49Z",
   "sources": {
     "HN Hiring": 408,
     "Y Combinator": 169,
@@ -6535,7 +6535,7 @@
     {
       "name": "Opinion",
       "website": "",
-      "one_liner": "Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better",
+      "one_liner": "Opinion: What do students gain from the first two years of medical school?",
       "stage": null,
       "batch": null,
       "team_size": null,
@@ -6544,6 +6544,11 @@
         "STAT News"
       ],
       "evidence": [
+        {
+          "source": "STAT News",
+          "url": "https://www.statnews.com/2026/12/19/stat-letters-to-editor-medical-school-step-1-deramiocel-china-biotech/?utm_campaign=rss",
+          "snippet": "Opinion: What do students gain from the first two years of medical school?"
+        },
         {
           "source": "STAT News",
           "url": "https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss",
@@ -7266,7 +7271,7 @@
       "one_liner": "Superintelligent health insurance that keeps employees healthy",
       "stage": "Early",
       "batch": "Summer 2026",
-      "team_size": 5,
+      "team_size": 6,
       "location": "San Francisco, CA, USA",
       "sources": [
         "Y Combinator"
@@ -10030,7 +10035,7 @@
       "name": "Verse Medical",
       "website": "http://versemedical.com/",
       "one_liner": "AI that that turns care plans into delivered care",
-      "stage": "Early",
+      "stage": "Growth",
       "batch": "Summer 2018",
       "team_size": 250,
       "location": "New York City, NY, USA",

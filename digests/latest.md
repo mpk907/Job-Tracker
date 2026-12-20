@@ -1,6 +1,6 @@
-# Pharma Digital Jobs — Week 50, 2026
+# Pharma Digital Jobs — Week 51, 2026
 
-_New roles posted between 2026-12-13 and 2026-12-13._
+_New roles posted between 2026-12-20 and 2026-12-20._
 
 **0 new digital roles** this week across 0 companies.
 
