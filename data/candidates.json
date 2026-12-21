@@ -1,15 +1,14 @@
 {
-  "generated_at": "2026-12-20T13:07:24Z",
+  "generated_at": "2026-12-21T13:41:48Z",
   "sources": {
     "HN Hiring": 408,
-    "Y Combinator": 169,
-    "MedCity News": 4,
-    "Endpoints News": 1,
+    "Y Combinator": 168,
+    "MedCity News": 5,
     "BioPharma Dive": 2,
     "STAT News": 1,
     "RockHealth": 2
   },
-  "count": 585,
+  "count": 584,
   "candidates": [
     {
       "name": "1 point by d8niel 61 days ago [",
@@ -2680,25 +2679,6 @@
       ]
     },
     {
-      "name": "Elevance",
-      "website": "",
-      "one_liner": "Elevance introduces new health plan that ditches deductibles and copays",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "Endpoints News"
-      ],
-      "evidence": [
-        {
-          "source": "Endpoints News",
-          "url": "https://endpoints.news/elevance-introduces-new-health-plan-that-ditches-deductibles-and-copays/",
-          "snippet": "Elevance introduces new health plan that ditches deductibles and copays"
-        }
-      ]
-    },
-    {
       "name": "Elevance Health",
       "website": "",
       "one_liner": "Elevance Health Launches Alternative Health Plan",
@@ -2733,6 +2713,25 @@
           "source": "HN Hiring",
           "url": "https://news.ycombinator.com/item?id=13541679#13546933",
           "snippet": "Elevate (Apple App of the Year 2014) | iOS Engineer | San Francisco, CA | Onsite | elevateapp.com Elevate is a cognitive training tool that was the recipient of"
+        }
+      ]
+    },
+    {
+      "name": "Elucid",
+      "website": "",
+      "one_liner": "Elucid Raises $80M to Advance AI-powered Imaging Platform for Cardiovascular Disease",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "MedCity News"
+      ],
+      "evidence": [
+        {
+          "source": "MedCity News",
+          "url": "https://medcitynews.com/2026/12/elucid-raises-80m-as-ge-healthcare-and-iag-increase-investments/",
+          "snippet": "Elucid Raises $80M to Advance AI-powered Imaging Platform for Cardiovascular Disease"
         }
       ]
     },
@@ -5806,19 +5805,6 @@
       ]
     },
     {
-      "name": "Miracle",
-      "website": "http://www.miracleml.com",
-      "one_liner": "Accelerate clinical trials with real-time, actionable insights",
-      "stage": "Early",
-      "batch": "Winter 2023",
-      "team_size": 8,
-      "location": "San Francisco, CA, USA",
-      "sources": [
-        "Y Combinator"
-      ],
-      "evidence": []
-    },
-    {
       "name": "Modern Health",
       "website": "https://www.modernhealth.com/",
       "one_liner": "A mental health benefits platform for employers.",
@@ -6535,7 +6521,7 @@
     {
       "name": "Opinion",
       "website": "",
-      "one_liner": "Opinion: What do students gain from the first two years of medical school?",
+      "one_liner": "Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity",
       "stage": null,
       "batch": null,
       "team_size": null,
@@ -6544,6 +6530,11 @@
         "STAT News"
       ],
       "evidence": [
+        {
+          "source": "STAT News",
+          "url": "https://www.statnews.com/2026/12/21/medical-school-diversity-equity-funders-philanthropy/?utm_campaign=rss",
+          "snippet": "Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity"
+        },
         {
           "source": "STAT News",
           "url": "https://www.statnews.com/2026/12/19/stat-letters-to-editor-medical-school-step-1-deramiocel-china-biotech/?utm_campaign=rss",
