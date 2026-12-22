@@ -1,14 +1,15 @@
 {
-  "generated_at": "2026-12-21T13:41:48Z",
+  "generated_at": "2026-12-22T13:05:35Z",
   "sources": {
     "HN Hiring": 408,
-    "Y Combinator": 168,
+    "Y Combinator": 169,
     "MedCity News": 5,
     "BioPharma Dive": 2,
-    "STAT News": 1,
-    "RockHealth": 2
+    "STAT News": 2,
+    "RockHealth": 2,
+    "Endpoints News": 1
   },
-  "count": 584,
+  "count": 587,
   "candidates": [
     {
       "name": "1 point by d8niel 61 days ago [",
@@ -2910,6 +2911,19 @@
           "snippet": "Evidation Health - San Francisco or Santa Barbara, CA We're hiring data scientists, data engineers, and software engineers to optimize healthcare. Work with a s"
         }
       ]
+    },
+    {
+      "name": "Exin Therapeutics",
+      "website": "https://www.exintherapeutics.com/",
+      "one_liner": "Agentic platform for predictive neuro drug discovery",
+      "stage": "Early",
+      "batch": "Winter 2025",
+      "team_size": 9,
+      "location": "San Francisco, CA, USA",
+      "sources": [
+        "Y Combinator"
+      ],
+      "evidence": []
     },
     {
       "name": "Exonic",
@@ -6146,6 +6160,25 @@
       ]
     },
     {
+      "name": "NIH",
+      "website": "",
+      "one_liner": "NIH launches first long Covid drug trial for young people",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "STAT News"
+      ],
+      "evidence": [
+        {
+          "source": "STAT News",
+          "url": "https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone/?utm_campaign=rss",
+          "snippet": "NIH launches first long Covid drug trial for young people"
+        }
+      ]
+    },
+    {
       "name": "Nines",
       "website": "",
       "one_liner": "Nines | Software Engineers | Full-Time | Palo Alto, CA Nines is the first-of-its-kind radiology service. Our radiologists and engineers are on a mission to build world-class tools to enable the best radiologists to deliver the best patient",
@@ -6521,7 +6554,7 @@
     {
       "name": "Opinion",
       "website": "",
-      "one_liner": "Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity",
+      "one_liner": "Opinion: Influencers promote testosterone for women. The science says something very different",
       "stage": null,
       "batch": null,
       "team_size": null,
@@ -6532,23 +6565,13 @@
       "evidence": [
         {
           "source": "STAT News",
+          "url": "https://www.statnews.com/2026/12/22/testosterone-for-women-data-research-fda-approval-trials-safety-efficacy/?utm_campaign=rss",
+          "snippet": "Opinion: Influencers promote testosterone for women. The science says something very different"
+        },
+        {
+          "source": "STAT News",
           "url": "https://www.statnews.com/2026/12/21/medical-school-diversity-equity-funders-philanthropy/?utm_campaign=rss",
           "snippet": "Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity"
-        },
-        {
-          "source": "STAT News",
-          "url": "https://www.statnews.com/2026/12/19/stat-letters-to-editor-medical-school-step-1-deramiocel-china-biotech/?utm_campaign=rss",
-          "snippet": "Opinion: What do students gain from the first two years of medical school?"
-        },
-        {
-          "source": "STAT News",
-          "url": "https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss",
-          "snippet": "Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better"
-        },
-        {
-          "source": "STAT News",
-          "url": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss",
-          "snippet": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this"
         }
       ]
     },
@@ -7475,6 +7498,25 @@
         "Y Combinator"
       ],
       "evidence": []
+    },
+    {
+      "name": "QurAlis",
+      "website": "",
+      "one_liner": "QurAlis raises $86M as Lilly-partnered biotech prepares for pivotal test in ALS",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "Endpoints News"
+      ],
+      "evidence": [
+        {
+          "source": "Endpoints News",
+          "url": "https://endpoints.news/quralis-raises-86m-as-lilly-partnered-biotech-prepares-for-pivotal-test-in-als/",
+          "snippet": "QurAlis raises $86M as Lilly-partnered biotech prepares for pivotal test in ALS"
+        }
+      ]
     },
     {
       "name": "Qventus",
