@@ -1,15 +1,14 @@
 {
-  "generated_at": "2026-12-22T13:05:35Z",
+  "generated_at": "2026-12-23T12:49:41Z",
   "sources": {
     "HN Hiring": 408,
     "Y Combinator": 169,
-    "MedCity News": 5,
-    "BioPharma Dive": 2,
-    "STAT News": 2,
-    "RockHealth": 2,
-    "Endpoints News": 1
+    "MedCity News": 6,
+    "Endpoints News": 2,
+    "STAT News": 1,
+    "RockHealth": 2
   },
-  "count": 587,
+  "count": 586,
   "candidates": [
     {
       "name": "1 point by d8niel 61 days ago [",
@@ -3287,25 +3286,6 @@
       ]
     },
     {
-      "name": "From royalties to clinical riches",
-      "website": "",
-      "one_liner": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "BioPharma Dive"
-      ],
-      "evidence": [
-        {
-          "source": "BioPharma Dive",
-          "url": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/",
-          "snippet": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future"
-        }
-      ]
-    },
-    {
       "name": "Front",
       "website": "",
       "one_liner": "Front-End Developer Description: Are you passionate about making intuitive yet powerful software? Do you want to play a big role in bringing new designs and ideas to users?\nCome join the company that's modernizing transit! DoubleMap is look",
@@ -3477,6 +3457,25 @@
           "source": "HN Hiring",
           "url": "https://news.ycombinator.com/item?id=15384262#15386533",
           "snippet": "Genomics plc | Oxford, UK | Fulltime | ONSITE |  https://www.genomicsplc.com/ \nGenomics plc is an ambitious genome analytics business formed in March 2014 by fo"
+        }
+      ]
+    },
+    {
+      "name": "Gilead",
+      "website": "",
+      "one_liner": "Gilead acquires a Tentarix drug and Formation does another licensing deal",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "Endpoints News"
+      ],
+      "evidence": [
+        {
+          "source": "Endpoints News",
+          "url": "https://endpoints.news/gilead-acquires-a-tentarix-drug-and-formation-does-another-licensing-deal/",
+          "snippet": "Gilead acquires a Tentarix drug and Formation does another licensing deal"
         }
       ]
     },
@@ -6160,25 +6159,6 @@
       ]
     },
     {
-      "name": "NIH",
-      "website": "",
-      "one_liner": "NIH launches first long Covid drug trial for young people",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "STAT News"
-      ],
-      "evidence": [
-        {
-          "source": "STAT News",
-          "url": "https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone/?utm_campaign=rss",
-          "snippet": "NIH launches first long Covid drug trial for young people"
-        }
-      ]
-    },
-    {
       "name": "Nines",
       "website": "",
       "one_liner": "Nines | Software Engineers | Full-Time | Palo Alto, CA Nines is the first-of-its-kind radiology service. Our radiologists and engineers are on a mission to build world-class tools to enable the best radiologists to deliver the best patient",
@@ -6310,9 +6290,9 @@
       "name": "Numen",
       "website": "https://www.numen.com",
       "one_liner": "Engineering a future without cancer deaths.",
-      "stage": "Growth",
+      "stage": "Early",
       "batch": "Summer 2023",
-      "team_size": 18,
+      "team_size": 21,
       "location": "San Francisco, CA, USA",
       "sources": [
         "Y Combinator"
@@ -6554,7 +6534,7 @@
     {
       "name": "Opinion",
       "website": "",
-      "one_liner": "Opinion: Influencers promote testosterone for women. The science says something very different",
+      "one_liner": "Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S.",
       "stage": null,
       "batch": null,
       "team_size": null,
@@ -6565,13 +6545,18 @@
       "evidence": [
         {
           "source": "STAT News",
-          "url": "https://www.statnews.com/2026/12/22/testosterone-for-women-data-research-fda-approval-trials-safety-efficacy/?utm_campaign=rss",
-          "snippet": "Opinion: Influencers promote testosterone for women. The science says something very different"
+          "url": "https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/?utm_campaign=rss",
+          "snippet": "Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S."
         },
         {
           "source": "STAT News",
-          "url": "https://www.statnews.com/2026/12/21/medical-school-diversity-equity-funders-philanthropy/?utm_campaign=rss",
-          "snippet": "Opinion: Philanthropic and institutional funders must support medical education grounded in diversity and equity"
+          "url": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/?utm_campaign=rss",
+          "snippet": "Opinion: Your AI remembers your health history. Can you take it with you?"
+        },
+        {
+          "source": "STAT News",
+          "url": "https://www.statnews.com/2026/12/22/testosterone-for-women-data-research-fda-approval-trials-safety-efficacy/?utm_campaign=rss",
+          "snippet": "Opinion: Influencers promote testosterone for women. The science says something very different"
         }
       ]
     },
@@ -7376,7 +7361,7 @@
     {
       "name": "Prosper",
       "website": "https://www.getprosper.ai?utm_source=yc&utm_medium=directory&utm_campaign=yc_directory",
-      "one_liner": "AI Phone Agents for Healthcare Operations",
+      "one_liner": "AI that turns patient demand into revenue growth",
       "stage": "Early",
       "batch": "Summer 2023",
       "team_size": 60,
@@ -8948,6 +8933,25 @@
       ]
     },
     {
+      "name": "Startup",
+      "website": "",
+      "one_liner": "Startup Raises $2M To Help Patients Navigate Healthcare with AI",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "MedCity News"
+      ],
+      "evidence": [
+        {
+          "source": "MedCity News",
+          "url": "https://medcitynews.com/2026/12/startup-raises-2m-to-help-patients-navigate-healthcare-with-ai/",
+          "snippet": "Startup Raises $2M To Help Patients Navigate Healthcare with AI"
+        }
+      ]
+    },
+    {
       "name": "Stasis Labs",
       "website": "",
       "one_liner": "Stasis Labs |  https://www.stasislabs.com  | Onsite Bangalore, India or Los Angeles, USA Up to 75% of injuries and deaths in hospitals happen to patients who lack continuous monitoring technology. Existing solutions are expensive and comple",
@@ -9500,25 +9504,6 @@
           "source": "HN Hiring",
           "url": "https://news.ycombinator.com/item?id=22665398#22676294",
           "snippet": "This looks useful, but by \"100% remote\" you don't mean companies that are remote-only, do you? I ask because at least one company I saw here (Eleanor Health) th"
-        }
-      ]
-    },
-    {
-      "name": "This week in charts",
-      "website": "",
-      "one_liner": "This week in charts: Which biotech VCs team up the most?",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "BioPharma Dive"
-      ],
-      "evidence": [
-        {
-          "source": "BioPharma Dive",
-          "url": "https://www.biopharmadive.com/news/biotech-charts-venture-capital-funding-2026-coinvestors/877282/",
-          "snippet": "This week in charts: Which biotech VCs team up the most?"
         }
       ]
     },
