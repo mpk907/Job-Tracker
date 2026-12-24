@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-23T12:49:41Z",
+  "generated_at": "2026-12-24T12:55:44Z",
   "sources": {
     "HN Hiring": 408,
     "Y Combinator": 169,
-    "MedCity News": 6,
-    "Endpoints News": 2,
+    "MedCity News": 7,
+    "Endpoints News": 3,
     "STAT News": 1,
     "RockHealth": 2
   },
-  "count": 586,
+  "count": 588,
   "candidates": [
     {
       "name": "1 point by d8niel 61 days ago [",
@@ -1340,6 +1340,25 @@
         "Y Combinator"
       ],
       "evidence": []
+    },
+    {
+      "name": "Calm Health",
+      "website": "",
+      "one_liner": "Calm Health Partners with Birches Health for Gambling Addiction Mental Health Support",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "MedCity News"
+      ],
+      "evidence": [
+        {
+          "source": "MedCity News",
+          "url": "https://medcitynews.com/2026/12/calm-health-partners-with-birches-health-for-gambling-addiction-mental-health-support/",
+          "snippet": "Calm Health Partners with Birches Health for Gambling Addiction Mental Health Support"
+        }
+      ]
     },
     {
       "name": "Camber",
@@ -2679,25 +2698,6 @@
       ]
     },
     {
-      "name": "Elevance Health",
-      "website": "",
-      "one_liner": "Elevance Health Launches Alternative Health Plan",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "MedCity News"
-      ],
-      "evidence": [
-        {
-          "source": "MedCity News",
-          "url": "https://medcitynews.com/2026/12/elevance-health-launches-alternative-health-plan/",
-          "snippet": "Elevance Health Launches Alternative Health Plan"
-        }
-      ]
-    },
-    {
       "name": "Elevate (Apple App of the Year 2014)",
       "website": "",
       "one_liner": "Elevate (Apple App of the Year 2014) | iOS Engineer | San Francisco, CA | Onsite | elevateapp.com Elevate is a cognitive training tool that was the recipient of Apple's App of the Year award and Google's Editors' Choice distinction. It has",
@@ -3578,6 +3578,25 @@
           "source": "HN Hiring",
           "url": "https://news.ycombinator.com/item?id=13541679#13544167",
           "snippet": "Gotthardt Health Group AG | Full Time | Heidelberg, Germany | C++ Developers / System Administrator / Python Back-End Developer Gotthardt Healthgroup AG  http:/"
+        }
+      ]
+    },
+    {
+      "name": "Grail offering",
+      "website": "",
+      "one_liner": "MediciNova's stock falls on ALS result; Grail offering raises $403M",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "Endpoints News"
+      ],
+      "evidence": [
+        {
+          "source": "Endpoints News",
+          "url": "https://endpoints.news/medicinovas-stock-falls-on-als-result-grail-offering-raises-403m/",
+          "snippet": "MediciNova's stock falls on ALS result; Grail offering raises $403M"
         }
       ]
     },
@@ -4621,6 +4640,25 @@
       ]
     },
     {
+      "name": "Kaiser Nurses",
+      "website": "",
+      "one_liner": "Kaiser Nurses: AI Use is Jeopardizing Patient Privacy and Safety",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "MedCity News"
+      ],
+      "evidence": [
+        {
+          "source": "MedCity News",
+          "url": "https://medcitynews.com/2026/12/kaiser-nurse-ai-listens-to-patient-calls-and-is-used-to-discipline-nurses/",
+          "snippet": "Kaiser Nurses: AI Use is Jeopardizing Patient Privacy and Safety"
+        }
+      ]
+    },
+    {
       "name": "Kaiser Permanente Medical Informatics",
       "website": "",
       "one_liner": "Kaiser Permanente Medical Informatics | Machine Learning Engineers and Scientists (Data Science Team), Backend Engineers (Applications Team) | San Diego, CA | ONSITE after the virus subsides Medical Informatics team develops clinical decisi",
@@ -5526,6 +5564,25 @@
       "evidence": []
     },
     {
+      "name": "MedCity FemFwd",
+      "website": "",
+      "one_liner": "MedCity FemFwd: Analyzing Payment Gaps Between Female and Male Procedures",
+      "stage": null,
+      "batch": null,
+      "team_size": null,
+      "location": null,
+      "sources": [
+        "MedCity News"
+      ],
+      "evidence": [
+        {
+          "source": "MedCity News",
+          "url": "https://medcitynews.com/2026/12/medcity-femfwd-analyzing-payment-gaps-between-female-and-male-procedures/",
+          "snippet": "MedCity FemFwd: Analyzing Payment Gaps Between Female and Male Procedures"
+        }
+      ]
+    },
+    {
       "name": "MedicaSafe, Inc.",
       "website": "",
       "one_liner": "MedicaSafe, Inc. | Front End Software Engineer | New York, NY | ONSITE | Full-time Position: Front End Software Engineer MedicaSafe Inc develops technologies to improve patient outcomes with a focus on medication adherence and addiction tre",
@@ -6290,7 +6347,7 @@
       "name": "Numen",
       "website": "https://www.numen.com",
       "one_liner": "Engineering a future without cancer deaths.",
-      "stage": "Early",
+      "stage": "Growth",
       "batch": "Summer 2023",
       "team_size": 21,
       "location": "San Francisco, CA, USA",
@@ -6534,7 +6591,7 @@
     {
       "name": "Opinion",
       "website": "",
-      "one_liner": "Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S.",
+      "one_liner": "Opinion: Women’s health needs more than recognition. It needs science",
       "stage": null,
       "batch": null,
       "team_size": null,
@@ -6545,6 +6602,11 @@
       "evidence": [
         {
           "source": "STAT News",
+          "url": "https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/?utm_campaign=rss",
+          "snippet": "Opinion: Women’s health needs more than recognition. It needs science"
+        },
+        {
+          "source": "STAT News",
           "url": "https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/?utm_campaign=rss",
           "snippet": "Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S."
         },
@@ -6552,11 +6614,6 @@
           "source": "STAT News",
           "url": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/?utm_campaign=rss",
           "snippet": "Opinion: Your AI remembers your health history. Can you take it with you?"
-        },
-        {
-          "source": "STAT News",
-          "url": "https://www.statnews.com/2026/12/22/testosterone-for-women-data-research-fda-approval-trials-safety-efficacy/?utm_campaign=rss",
-          "snippet": "Opinion: Influencers promote testosterone for women. The science says something very different"
         }
       ]
     },
@@ -7362,7 +7419,7 @@
       "name": "Prosper",
       "website": "https://www.getprosper.ai?utm_source=yc&utm_medium=directory&utm_campaign=yc_directory",
       "one_liner": "AI that turns patient demand into revenue growth",
-      "stage": "Early",
+      "stage": "Growth",
       "batch": "Summer 2023",
       "team_size": 60,
       "location": "New York City, NY, USA",
@@ -7692,25 +7749,6 @@
           "source": "HN Hiring",
           "url": "https://news.ycombinator.com/item?id=12846216#12846959",
           "snippet": "Remote | Senior PHP Engineer We are looking for Full-Stack Engineer with more than 3 years of experience with PHP. Perks: - Health insurance - Learning budget -"
-        }
-      ]
-    },
-    {
-      "name": "Report",
-      "website": "",
-      "one_liner": "Report: Frontier AI Models Practicing Medicine Fail Most of the Time",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "MedCity News"
-      ],
-      "evidence": [
-        {
-          "source": "MedCity News",
-          "url": "https://medcitynews.com/2026/12/report-frontier-ai-models-practicing-medicine-fail-most-of-the-time/",
-          "snippet": "Report: Frontier AI Models Practicing Medicine Fail Most of the Time"
         }
       ]
     },
