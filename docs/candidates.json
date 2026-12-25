@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-24T12:55:44Z",
+  "generated_at": "2026-12-25T12:46:05Z",
   "sources": {
     "HN Hiring": 408,
     "Y Combinator": 169,
-    "MedCity News": 7,
+    "MedCity News": 5,
     "Endpoints News": 3,
     "STAT News": 1,
     "RockHealth": 2
   },
-  "count": 588,
+  "count": 586,
   "candidates": [
     {
       "name": "1 point by d8niel 61 days ago [",
@@ -254,25 +254,6 @@
         "Y Combinator"
       ],
       "evidence": []
-    },
-    {
-      "name": "Airfield Bio",
-      "website": "",
-      "one_liner": "Airfield Bio Launches With $285M for Clinical Trials of Dual-Targeting COPD, Asthma Drug",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "MedCity News"
-      ],
-      "evidence": [
-        {
-          "source": "MedCity News",
-          "url": "https://medcitynews.com/2026/12/airfield-bio-copd-asthma-inflammation-bispecific-antibody-tslp-il-33/",
-          "snippet": "Airfield Bio Launches With $285M for Clinical Trials of Dual-Targeting COPD, Asthma Drug"
-        }
-      ]
     },
     {
       "name": "akira.md",
@@ -8713,25 +8694,6 @@
           "source": "HN Hiring",
           "url": "https://news.ycombinator.com/item?id=15384262#15385675",
           "snippet": "Smartleaf | Senior Software Developer | Boston (Cambridge) | ONSITE, Full-time We are making it possible for all investors to get the level of portfolio oversig"
-        }
-      ]
-    },
-    {
-      "name": "Smirk Health",
-      "website": "",
-      "one_liner": "Smirk Health Raises $12M to Put Individuals at the Center of Health Benefits",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "MedCity News"
-      ],
-      "evidence": [
-        {
-          "source": "MedCity News",
-          "url": "https://medcitynews.com/2026/12/smirk-health-raises-12m-to-put-individuals-at-the-center-of-health-benefits/",
-          "snippet": "Smirk Health Raises $12M to Put Individuals at the Center of Health Benefits"
         }
       ]
     },
