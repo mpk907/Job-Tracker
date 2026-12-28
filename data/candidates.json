@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T14:16:34Z",
+  "generated_at": "2026-12-28T14:59:07Z",
   "sources": {
     "HN Hiring": 408,
     "Y Combinator": 169,
@@ -2086,7 +2086,7 @@
     },
     {
       "name": "Cova",
-      "website": "https://cova.care/",
+      "website": "https://carewithcova.com/",
       "one_liner": "Financial infrastructure for family caregiving",
       "stage": "Early",
       "batch": "Summer 2026",
@@ -6572,7 +6572,7 @@
     {
       "name": "Opinion",
       "website": "",
-      "one_liner": "Opinion: Women’s health needs more than recognition. It needs science",
+      "one_liner": "Opinion: HIV prevention is being held back by American health policy",
       "stage": null,
       "batch": null,
       "team_size": null,
@@ -6581,6 +6581,11 @@
         "STAT News"
       ],
       "evidence": [
+        {
+          "source": "STAT News",
+          "url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss",
+          "snippet": "Opinion: HIV prevention is being held back by American health policy"
+        },
         {
           "source": "STAT News",
           "url": "https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/?utm_campaign=rss",
