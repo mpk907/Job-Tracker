@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-28T14:59:07Z",
+  "generated_at": "2026-12-29T14:06:59Z",
   "sources": {
     "HN Hiring": 408,
-    "Y Combinator": 169,
+    "Y Combinator": 170,
     "MedCity News": 5,
     "Endpoints News": 3,
     "STAT News": 1,
     "RockHealth": 2
   },
-  "count": 586,
+  "count": 587,
   "candidates": [
     {
       "name": "1 point by d8niel 61 days ago [",
@@ -604,6 +604,19 @@
           "snippet": "Aquila | Senior Software Engineer, Senior Data Engineer | SF, NYC | REMOTE, CONTRACT  https://aquilacashflow.com  About Aquila:\nWe are back to Who's Hiring afte"
         }
       ]
+    },
+    {
+      "name": "Archean Sciences",
+      "website": "https://archean.bio/",
+      "one_liner": "Engineered neural tissue for human health and biohybrid computing.",
+      "stage": "Early",
+      "batch": "Winter 2027",
+      "team_size": 3,
+      "location": "Champaign, IL, USA",
+      "sources": [
+        "Y Combinator"
+      ],
+      "evidence": []
     },
     {
       "name": "ArchForm",
@@ -6572,7 +6585,7 @@
     {
       "name": "Opinion",
       "website": "",
-      "one_liner": "Opinion: HIV prevention is being held back by American health policy",
+      "one_liner": "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
       "stage": null,
       "batch": null,
       "team_size": null,
@@ -6581,6 +6594,11 @@
         "STAT News"
       ],
       "evidence": [
+        {
+          "source": "STAT News",
+          "url": "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss",
+          "snippet": "Opinion: We taught Americans to quit smoking. We can do the same for drugs"
+        },
         {
           "source": "STAT News",
           "url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss",
@@ -6595,11 +6613,6 @@
           "source": "STAT News",
           "url": "https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/?utm_campaign=rss",
           "snippet": "Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S."
-        },
-        {
-          "source": "STAT News",
-          "url": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/?utm_campaign=rss",
-          "snippet": "Opinion: Your AI remembers your health history. Can you take it with you?"
         }
       ]
     },
