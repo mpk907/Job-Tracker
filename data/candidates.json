@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-29T14:06:59Z",
+  "generated_at": "2026-12-30T13:18:09Z",
   "sources": {
     "HN Hiring": 408,
     "Y Combinator": 170,
     "MedCity News": 5,
-    "Endpoints News": 3,
+    "Endpoints News": 2,
     "STAT News": 1,
     "RockHealth": 2
   },
-  "count": 587,
+  "count": 586,
   "candidates": [
     {
       "name": "1 point by d8niel 61 days ago [",
@@ -6585,7 +6585,7 @@
     {
       "name": "Opinion",
       "website": "",
-      "one_liner": "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
+      "one_liner": "Opinion: STAT readers’ hottest takes on medicine in 2026",
       "stage": null,
       "batch": null,
       "team_size": null,
@@ -6594,6 +6594,16 @@
         "STAT News"
       ],
       "evidence": [
+        {
+          "source": "STAT News",
+          "url": "https://www.statnews.com/2026/12/30/health-care-medicine-2026-ai-hot-takes/?utm_campaign=rss",
+          "snippet": "Opinion: STAT readers’ hottest takes on medicine in 2026"
+        },
+        {
+          "source": "STAT News",
+          "url": "https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/?utm_campaign=rss",
+          "snippet": "Opinion: How the U.S. medical school association thinks about AI"
+        },
         {
           "source": "STAT News",
           "url": "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss",
@@ -6608,11 +6618,6 @@
           "source": "STAT News",
           "url": "https://www.statnews.com/2026/12/24/womens-health-research-nih-research-executive-order-definition-science/?utm_campaign=rss",
           "snippet": "Opinion: Women’s health needs more than recognition. It needs science"
-        },
-        {
-          "source": "STAT News",
-          "url": "https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/?utm_campaign=rss",
-          "snippet": "Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S."
         }
       ]
     },
@@ -7539,25 +7544,6 @@
         "Y Combinator"
       ],
       "evidence": []
-    },
-    {
-      "name": "QurAlis",
-      "website": "",
-      "one_liner": "QurAlis raises $86M as Lilly-partnered biotech prepares for pivotal test in ALS",
-      "stage": null,
-      "batch": null,
-      "team_size": null,
-      "location": null,
-      "sources": [
-        "Endpoints News"
-      ],
-      "evidence": [
-        {
-          "source": "Endpoints News",
-          "url": "https://endpoints.news/quralis-raises-86m-as-lilly-partnered-biotech-prepares-for-pivotal-test-in-als/",
-          "snippet": "QurAlis raises $86M as Lilly-partnered biotech prepares for pivotal test in ALS"
-        }
-      ]
     },
     {
       "name": "Qventus",
