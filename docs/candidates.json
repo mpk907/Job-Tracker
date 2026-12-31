@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-30T13:18:09Z",
+  "generated_at": "2026-12-31T13:36:11Z",
   "sources": {
     "HN Hiring": 408,
-    "Y Combinator": 170,
+    "Y Combinator": 169,
     "MedCity News": 5,
     "Endpoints News": 2,
     "STAT News": 1,
     "RockHealth": 2
   },
-  "count": 586,
+  "count": 585,
   "candidates": [
     {
       "name": "1 point by d8niel 61 days ago [",
@@ -5889,19 +5889,6 @@
       "batch": "Summer 2026",
       "team_size": 4,
       "location": "Toronto, ON, Canada",
-      "sources": [
-        "Y Combinator"
-      ],
-      "evidence": []
-    },
-    {
-      "name": "Moonset Health",
-      "website": "https://www.moonsethealth.com/",
-      "one_liner": "AI for Post-Acute Senior Care (Hospice, Home Health, Skilled Nursing…",
-      "stage": "Early",
-      "batch": "Fall 2024",
-      "team_size": 6,
-      "location": "Seattle, WA, USA",
       "sources": [
         "Y Combinator"
       ],
